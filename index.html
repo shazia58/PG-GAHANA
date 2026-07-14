@@ -1,0 +1,5181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study at SEU University, Georgia | Undergraduate Immersion Program by SEU and MIT</title>
+  <meta name="description"
+    content="Meet the Official SEU &amp; MIT University Professors at the Immersion Program by SEU and MIT in Visakhapatnam. Explore undergraduate programs, scholarships, and career opportunities.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --navy-deep: #0b1e36;
+      /* Deep professional navy */
+      --navy: #142d4c;
+      --blue: #1f4068;
+      --blue-bright: #2a5fa0;
+      --gold: #cca10a;
+      /* Premium Gahana gold/yellow */
+      --gold-light: #ffd24d;
+      --ivory: #f8fafc;
+      --white: #ffffff;
+      --ink: #1e293b;
+      --slate: #64748b;
+      --line: #e2e8f0;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-soft: 0 10px 30px -10px rgba(15, 30, 54, 0.08);
+      --shadow-card: 0 4px 20px -2px rgba(15, 30, 54, 0.05);
+      --container: 1140px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section[id] {
+      scroll-margin-top: 95px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        animation-duration: 0.001ms !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    h1,
+    h2,
+    h3,
+    .display {
+      font-family: 'Montserrat', system-ui, sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .wrap {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    section {
+      position: relative;
+    }
+
+    .section-pad {
+      padding: 90px 0;
+    }
+
+    .section-head {
+      max-width: 640px;
+      margin-bottom: 54px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(26px, 3.8vw, 36px);
+      font-weight: 700;
+      color: var(--navy-deep);
+      line-height: 1.25;
+      margin-top: 10px;
+    }
+
+    .section-head p {
+      color: var(--slate);
+      font-size: 16px;
+      margin-top: 14px;
+      line-height: 1.6;
+    }
+
+    .center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 14.5px;
+      transition: all .25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--navy-deep);
+      color: #fff;
+      box-shadow: 0 8px 16px rgba(11, 30, 54, 0.15);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 20px rgba(11, 30, 54, 0.22);
+      background: var(--navy);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #fff;
+      box-shadow: 0 8px 16px rgba(204, 161, 10, 0.2);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+      box-shadow: 0 12px 20px rgba(204, 161, 10, 0.3);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: #fff;
+    }
+
+    .btn-outline-dark {
+      border: 1.5px solid var(--navy-deep);
+      color: var(--navy-deep);
+    }
+
+    .btn-outline-dark:hover {
+      background: rgba(11, 30, 54, 0.04);
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    .btn-sm {
+      padding: 9px 18px;
+      font-size: 13px;
+    }
+
+    /* ---------- Hero Countdown Timer Widget ---------- */
+    .hero-countdown {
+      margin-top: 24px;
+      display: inline-flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .hero-countdown-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-light);
+    }
+
+    .countdown-cards {
+      display: flex;
+      gap: 12px;
+    }
+
+    .cd-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-md);
+      min-width: 64px;
+      padding: 10px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      backdrop-filter: blur(8px);
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .cd-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .cd-card span {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cd-card label {
+      font-size: 10px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.6);
+      text-transform: uppercase;
+      margin-top: 4px;
+      letter-spacing: 0.05em;
+    }
+
+    /* ---------- New Hero & Nav Styles (Matching C:\Users\HP\Downloads\USD 220 (3).png) ---------- */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #050f1d;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .brand img {
+      height: 52px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-cta-group {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-phone-link {
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-phone-link:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-phone-link svg {
+      color: #ffffff;
+    }
+
+    #nav-tuition {
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 14px;
+      transition: color 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      border-left: 1px solid rgba(255, 255, 255, 0.3);
+      padding-left: 20px;
+    }
+
+    #nav-tuition:hover {
+      color: var(--gold-light);
+    }
+
+    #nav-apply {
+      background-color: #d1a108;
+      color: #ffffff !important;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 22px;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(209, 161, 8, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: none;
+    }
+
+    #nav-apply:hover {
+      background-color: var(--gold-light);
+      color: #0b1e36 !important;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(209, 161, 8, 0.4);
+    }
+
+    /* New Hero Layout */
+    .new-hero-sec {
+      background-color: #ffffff;
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .new-hero-wrap {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      padding-top: 36px;
+      /* Tight, balanced space below navigation bar */
+      padding-bottom: 40px;
+      /* Clean gap above the bottom banner */
+    }
+
+    .new-hero-left-content {
+      width: 54%;
+      /* Prevents text from overlapping with absolute visual on the right */
+      padding-bottom: 10px;
+    }
+
+    /* Association Card */
+    .association-card-container {
+      position: relative;
+      padding-top: 12px;
+      margin-bottom: 24px;
+      /* Reduced gap below the card */
+      max-width: 420px;
+    }
+
+    .association-eyebrow {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #050f1d;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 18px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+      z-index: 5;
+    }
+
+    .association-card {
+      background: #ffffff;
+      border: 1.5px solid #d1d5db;
+      border-radius: 16px;
+      padding: 20px 24px 0 24px;
+      /* Balanced padding for large logos */
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .association-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      /* Slightly wider gap */
+      width: 100%;
+      margin-bottom: 16px;
+    }
+
+    .association-logo-item {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2px;
+    }
+
+    .association-logo-item img {
+      max-height: 92px;
+      /* Large, highlighted logos */
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .association-logo-martin {
+      max-height: 108px !important;
+      /* Enlarge the Martin Trust Centre logo specifically */
+      transform: scale(1.1);
+      /* Scale up for visual prominence */
+      transform-origin: center;
+    }
+
+    .association-divider {
+      width: 1px;
+      height: 84px;
+      /* Taller divider matching the large logos */
+      background-color: #e5e7eb;
+    }
+
+    .association-banner {
+      background-color: #050f1d;
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 8px 0;
+      /* Compact banner height */
+      width: calc(100% + 48px);
+      /* Stretch to bleed exactly to the 24px container padding */
+      margin-left: -24px;
+      /* Pull to left edge */
+      margin-right: -24px;
+      /* Pull to right edge */
+      margin-bottom: 0;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      border-bottom-left-radius: 14px;
+      /* Matches parent card border radius */
+      border-bottom-right-radius: 14px;
+    }
+
+    .association-banner-divider {
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    /* Headline */
+    .new-hero-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(30px, 3.8vw, 44px);
+      font-weight: 800;
+      line-height: 1.25;
+      color: #050f1d;
+      margin-bottom: 16px;
+      /* Tight spacing above gold accent line */
+    }
+
+    .text-mit-red {
+      color: #a31d1d;
+    }
+
+    /* Gold Horizontal Accent Line below headline */
+    .headline-gold-line {
+      width: 80px;
+      height: 4px;
+      background-color: var(--gold);
+      margin-bottom: 24px;
+      border-radius: 2px;
+    }
+
+    /* Georgia Description Card */
+    .georgia-badge-card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 40px;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      max-width: 520px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    }
+
+    .georgia-badge-icon {
+      background-color: #e5b417;
+      color: #ffffff;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .georgia-badge-text {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    /* Bleed container for the right visual */
+    .new-hero-visual-bleed {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 48%;
+      /* Bleeds to the right edge */
+      z-index: 5;
+    }
+
+    .curved-border-gold {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      clip-path: ellipse(100% 70% at 100% 50%);
+      /* Sweeping mathematically perfect ellipse arc */
+      z-index: 1;
+    }
+
+    .curved-visual-wrapper {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: calc(100% - 18px);
+      /* 18px broader crescent width offset for the gold line */
+      height: 100%;
+      clip-path: ellipse(100% 70% at 100% 50%);
+      /* Sweeping mathematically perfect ellipse arc */
+      z-index: 2;
+      overflow: hidden;
+      background-color: #050f1d;
+    }
+
+    .curved-visual-img {
+      width: 100%;
+      height: 100%;
+      background-image: url('https://cc.seu.edu.ge/videos/674f2173077dc.jpg');
+      background-size: cover;
+      background-position: right center;
+      /* Focuses on the red tower on the right and graduates */
+      background-repeat: no-repeat;
+    }
+
+    /* Exclusive MIT Opportunity Banner */
+    .mit-opportunity-banner {
+      background: #050f1d;
+      border: 1.5px solid var(--gold-light);
+      border-radius: 20px;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin-top: 40px;
+      position: relative;
+      z-index: 10;
+      box-shadow: 0 15px 35px rgba(5, 15, 29, 0.2);
+    }
+
+    .mit-opp-col {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex: 1.2;
+    }
+
+    .mit-opp-col.opp-col-1 {
+      flex: 0 0 240px;
+    }
+
+    .mit-opp-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      flex-shrink: 0;
+    }
+
+    .mit-opp-icon svg {
+      width: 22px;
+      height: 22px;
+      color: var(--gold-light);
+    }
+
+    .opp-text-group {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .opp-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .opp-subtitle {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .opp-description {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 500;
+    }
+
+    .opp-description .highlight {
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .mit-opp-divider {
+      width: 1px;
+      height: 48px;
+      background-color: rgba(255, 255, 255, 0.15);
+      flex-shrink: 0;
+    }
+
+    /* Bottom Partners Banner (MIT --- GLEAN --- ORBIT) */
+    .partners-logos-banner {
+      background-color: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 16px 0;
+      width: 100%;
+    }
+
+    .partners-logos-wrap {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .partners-logos-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .partner-logo-circle {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .partner-logo-circle.partner-logo-mit {
+      border: 2px solid #a31d1d;
+    }
+
+    .partner-logo-circle.partner-logo-glean {
+      border: 2px solid #475569;
+    }
+
+    .partner-logo-circle.partner-logo-orbit {
+      border: 2px solid #a31d1d;
+    }
+
+    .partner-logo-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .partner-logo-line {
+      width: 30px;
+      height: 0;
+      border-top: 2.5px dashed #475569;
+      /* Dark grey dashed lines matching Image 2 */
+    }
+
+    /* Seamless scrolling marquee styles */
+    .partners-logos-right {
+      flex: 1;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 60px;
+      animation: marquee-scroll 25s linear infinite;
+      white-space: nowrap;
+      width: max-content;
+    }
+
+    .marquee-text {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .marquee-text .text-red {
+      color: #a31d1d;
+    }
+
+    .marquee-text .text-blue {
+      color: #050f1d;
+    }
+
+    @keyframes marquee-scroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-33.333%);
+      }
+
+      /* Seamlessly loop through 3 items */
+    }
+
+    /* Responsive Overrides */
+    @media (max-width: 991px) {
+      .new-hero-sec {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .new-hero-wrap {
+        padding-top: 30px;
+        padding-bottom: 40px;
+      }
+
+      .new-hero-left-content {
+        width: 100%;
+        padding-bottom: 0;
+      }
+
+      .new-hero-visual-bleed {
+        position: relative;
+        width: 100%;
+        height: 340px;
+        order: -1;
+        /* Place image on top of text on mobile */
+      }
+
+      .curved-border-gold {
+        clip-path: none;
+        border-radius: 0;
+      }
+
+      .curved-visual-wrapper {
+        left: 0;
+        width: 100%;
+        clip-path: none;
+        border-radius: 0;
+      }
+
+      .mit-opportunity-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 24px;
+        margin-top: 30px;
+      }
+
+      .mit-opp-divider {
+        display: none;
+      }
+
+      .mit-opp-col.opp-col-1 {
+        flex: none;
+        width: 100%;
+      }
+
+      .partners-logos-wrap {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-phone-link {
+        display: none !important;
+        /* Hide phone on mobile */
+      }
+
+      #nav-tuition {
+        display: none !important;
+        /* Hide programs jump link on mobile */
+      }
+
+      .nav .wrap {
+        height: 70px;
+        /* Slightly more compact navigation */
+        padding: 0 16px;
+      }
+
+      .brand img {
+        height: 42px;
+        /* Proportionate logo sizing */
+      }
+
+      #nav-apply {
+        padding: 8px 18px;
+        font-size: 13px;
+      }
+
+      .h-card-left,
+      .h-card-right {
+        padding: 28px 20px;
+      }
+
+      .pricing-free-badge {
+        font-size: 30px;
+        gap: 8px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .new-hero-visual-bleed {
+        height: 260px;
+        /* Balanced image height on small phones */
+      }
+
+      .association-card {
+        padding: 16px 16px 0 16px;
+        /* Tighter padding for narrow screens */
+      }
+
+      .association-logos {
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+
+      .association-logo-item img {
+        max-height: 72px;
+        /* Scale down SEU logo on mobile */
+      }
+
+      .association-logo-martin {
+        max-height: 84px !important;
+        /* Scale down Martin Trust logo on mobile */
+      }
+
+      .association-divider {
+        height: 64px;
+        /* Shorter separator */
+      }
+
+      .association-banner {
+        width: calc(100% + 32px) !important;
+        /* Stretch exactly to the mobile card 16px padding */
+        margin-left: -16px !important;
+        margin-right: -16px !important;
+      }
+
+      .georgia-badge-card {
+        padding: 10px 16px;
+        gap: 12px;
+      }
+
+      .sticky-cta .txt span {
+        display: none !important;
+        /* Hide long secondary text to fit button */
+      }
+
+      .sticky-cta .btn {
+        padding: 9px 14px;
+        font-size: 12px;
+      }
+
+      .h-card-left,
+      .h-card-right {
+        padding: 20px 14px;
+      }
+
+      .pricing-free-badge {
+        font-size: 24px;
+        gap: 6px;
+      }
+    }
+
+    /* Preserved Pricing Styles */
+    .crossed-price {
+      position: relative;
+      display: inline-block;
+      color: #ffffff;
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .crossed-price::before,
+    .crossed-price::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 2px;
+      background: var(--gold-light);
+    }
+
+    .crossed-price::before {
+      transform: rotate(15deg);
+    }
+
+    .crossed-price::after {
+      transform: rotate(-15deg);
+    }
+
+    .free-cost-badge {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      color: var(--navy-deep);
+      font-size: 26px;
+      font-weight: 900;
+      padding: 8px 24px;
+      border-radius: 30px;
+      display: inline-block;
+      letter-spacing: 0.05em;
+      box-shadow: 0 8px 20px rgba(204, 161, 10, 0.3);
+      margin-top: 8px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .one-line-heading {
+      white-space: normal;
+    }
+
+    @media (min-width: 600px) {
+      .one-line-heading {
+        white-space: nowrap;
+      }
+    }
+
+    /* ---------- Highlighted Event Details Section ---------- */
+    .highlight-details-sec {
+      background: var(--navy-deep);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      padding: 60px 0;
+      border: none;
+    }
+
+    .highlight-details-sec::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('georgia-tbilisi.png') center center / cover no-repeat;
+      opacity: 0.16;
+      z-index: 0;
+    }
+
+    .highlight-details-sec>.wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    .highlight-card {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(12px);
+      display: grid;
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .highlight-card {
+        grid-template-columns: 1.25fr 0.75fr;
+      }
+    }
+
+    .h-card-left {
+      padding: 40px;
+    }
+
+    .h-card-right {
+      background: linear-gradient(135deg, rgba(15, 30, 54, 0.95) 0%, #080f1b 100%);
+      border: 1px solid rgba(204, 161, 10, 0.3);
+      border-radius: var(--radius-lg);
+      color: #fff;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      box-shadow: inset 0 0 30px rgba(204, 161, 10, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .h-card-right:hover {
+      box-shadow: inset 0 0 40px rgba(204, 161, 10, 0.1), 0 10px 30px rgba(204, 161, 10, 0.1);
+      border-color: rgba(204, 161, 10, 0.5);
+    }
+
+    /* ---------- Redesigned Pricing Card Styles ---------- */
+    .pricing-header-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .pricing-header-line::before,
+    .pricing-header-line::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, rgba(204, 161, 10, 0), rgba(204, 161, 10, 0.8));
+    }
+
+    .pricing-header-line::after {
+      background: linear-gradient(to left, rgba(204, 161, 10, 0), rgba(204, 161, 10, 0.8));
+    }
+
+    .pricing-header-title {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pricing-header-title::before,
+    .pricing-header-title::after {
+      content: "•";
+      font-size: 12px;
+      color: var(--gold-light);
+    }
+
+    .pricing-price-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+
+    .crossed-price-spark {
+      display: inline-block;
+      width: 20px;
+      height: 14px;
+      background-size: contain;
+      background-repeat: no-repeat;
+      vertical-align: middle;
+    }
+
+    .sparks-left {
+      background-image: url("data:image/svg+xml,%3Csvg width='20' height='14' viewBox='0 0 20 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='2' y1='7' x2='12' y2='7' stroke='%23f1c40f' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='4' y1='2' x2='11' y2='5' stroke='%23f1c40f' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='4' y1='12' x2='11' y2='9' stroke='%23f1c40f' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+      margin-right: 8px;
+    }
+
+    .sparks-right {
+      background-image: url("data:image/svg+xml,%3Csvg width='20' height='14' viewBox='0 0 20 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='2' y1='7' x2='12' y2='7' stroke='%23f1c40f' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='4' y1='2' x2='11' y2='5' stroke='%23f1c40f' stroke-width='2' stroke-linecap='round'/%3E%3Cline x1='4' y1='12' x2='11' y2='9' stroke='%23f1c40f' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+      transform: scaleX(-1);
+      margin-left: 8px;
+    }
+
+    .pricing-free-badge {
+      font-size: 38px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      line-height: 1.1;
+      margin-top: 4px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      width: 100%;
+      text-shadow: 0 0 20px rgba(241, 196, 15, 0.25);
+    }
+
+    .free-text-gold {
+      color: var(--gold-light);
+    }
+
+    .free-text-white {
+      color: #ffffff;
+    }
+
+    .pricing-divider-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin-bottom: 16px;
+    }
+
+    .pricing-divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, rgba(255, 255, 255, 0.02), rgba(204, 161, 10, 0.3));
+    }
+
+    .pricing-divider-line:last-child {
+      background: linear-gradient(to left, rgba(255, 255, 255, 0.02), rgba(204, 161, 10, 0.3));
+    }
+
+    .pricing-divider-circle {
+      width: 28px;
+      height: 28px;
+      border: 1px solid rgba(204, 161, 10, 0.6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #080f1b;
+      color: var(--gold-light);
+      margin: 0 12px;
+      box-shadow: 0 0 15px rgba(204, 161, 10, 0.2);
+    }
+
+    .pricing-terms {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.5;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .pricing-terms .gold-highlight {
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .btn-pricing-register {
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+      color: var(--navy-deep) !important;
+      border-radius: 30px;
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      box-shadow: 0 8px 20px rgba(204, 161, 10, 0.3);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: none;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .btn-pricing-register:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(204, 161, 10, 0.4);
+    }
+
+    .btn-calendar-icon {
+      display: flex;
+      align-items: center;
+      color: var(--navy-deep);
+    }
+
+    .btn-divider-pipe {
+      width: 1px;
+      height: 18px;
+      background: rgba(11, 30, 54, 0.25);
+    }
+
+    .btn-register-text {
+      color: var(--navy-deep);
+    }
+
+    .h-info-row {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .h-info-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .h-info-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+    }
+
+    .h-info-content h4 {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      letter-spacing: 0.08em;
+    }
+
+    .h-info-content p {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-top: 2px;
+    }
+
+    .h-info-content span {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.7);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .h-card-right .entry-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .h-card-right .entry-price {
+      font-size: 36px;
+      font-weight: 800;
+      color: #fff;
+      margin: 10px 0;
+    }
+
+    .h-card-right .entry-sub {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 24px;
+    }
+
+    /* ---------- About Event Unified Grid Layout ---------- */
+    .about-unified-grid {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: 1fr;
+      margin-top: 32px;
+    }
+
+    @media (min-width: 640px) {
+      .about-unified-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .about-unified-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto auto auto;
+        align-items: stretch;
+      }
+
+      .card-1 {
+        grid-column: 1;
+        grid-row: 1;
+      }
+
+      .card-2 {
+        grid-column: 2;
+        grid-row: 1;
+      }
+
+      .card-3 {
+        grid-column: 3;
+        grid-row: 1 / span 2;
+      }
+
+      .card-4 {
+        grid-column: 1;
+        grid-row: 2;
+      }
+
+      .card-5 {
+        grid-column: 2;
+        grid-row: 2;
+      }
+
+      .card-6 {
+        grid-column: 1;
+        grid-row: 3;
+      }
+
+      .card-7 {
+        grid-column: 2;
+        grid-row: 3;
+      }
+
+      .card-8 {
+        grid-column: 3;
+        grid-row: 3;
+      }
+    }
+
+    /* ---------- Premium Callout Cards for Key Highlights ---------- */
+    .premium-callout-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .premium-callout-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .premium-callout-card {
+      background: linear-gradient(135deg, rgba(204, 161, 10, 0.07) 0%, rgba(204, 161, 10, 0.02) 100%);
+      border: 1px solid rgba(204, 161, 10, 0.35);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(204, 161, 10, 0.04);
+      height: 100%;
+    }
+
+    .premium-callout-card::after {
+      content: "★";
+      position: absolute;
+      right: 15px;
+      bottom: 0;
+      font-size: 80px;
+      font-weight: 900;
+      color: rgba(204, 161, 10, 0.04);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .premium-callout-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: 0 12px 30px rgba(204, 161, 10, 0.12);
+    }
+
+    .premium-callout-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--gold);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 15px rgba(204, 161, 10, 0.25);
+      flex-shrink: 0;
+    }
+
+    .premium-callout-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .premium-callout-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .premium-callout-header h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy-deep);
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .premium-callout-info p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--slate);
+      margin: 0;
+    }
+
+    .premium-callout-info p strong {
+      color: var(--navy-deep);
+    }
+
+    /* Pointwise list styling for cards */
+    .premium-callout-info ul,
+    .choose-card ul,
+    .about-highlight-item ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 8px;
+    }
+
+    .premium-callout-info li,
+    .choose-card li,
+    .about-highlight-item li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--slate);
+      margin-bottom: 6px;
+    }
+
+    .premium-callout-info li::before,
+    .choose-card li::before,
+    .about-highlight-item li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    /* ---------- About Event ---------- */
+    .about-event {
+      background: #ffffff;
+    }
+
+    .about-highlights-grid-left {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .about-highlights-grid-right {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .about-highlights-grid-left {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+      }
+
+      .about-highlights-grid-right {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+      }
+    }
+
+
+
+    .about-highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(15, 30, 54, 0.02);
+    }
+
+    .about-highlight-item:hover {
+      transform: translateY(-2px);
+      border-color: rgba(204, 161, 10, 0.25);
+      box-shadow: 0 10px 24px rgba(15, 30, 54, 0.05);
+    }
+
+    .about-highlight-item svg {
+      flex-shrink: 0;
+      color: var(--gold);
+      background: rgba(204, 161, 10, 0.06);
+      padding: 8px;
+      border-radius: 8px;
+      width: 36px;
+      height: 36px;
+    }
+
+    .about-highlight-item p {
+      font-size: 13.5px;
+      color: var(--slate);
+      line-height: 1.55;
+    }
+
+    .about-highlight-item p strong {
+      color: var(--navy-deep);
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .about-speaker-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--line);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .about-speaker-img-wrap {
+      position: relative;
+      height: 250px;
+      overflow: hidden;
+      background: var(--navy-deep);
+    }
+
+    .about-speaker-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .about-speaker-card:hover .about-speaker-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .about-speaker-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: var(--gold);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 6px 12px;
+      border-radius: 100px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .about-speaker-info {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .about-speaker-info h4 {
+      font-size: 18px;
+      color: var(--navy-deep);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .about-speaker-info p {
+      font-size: 13.5px;
+      color: var(--slate);
+      line-height: 1.6;
+    }
+
+
+    /* ---------- Why Choose ---------- */
+    .choose {
+      background: #ffffff;
+      color: var(--ink);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .choose-bg-img {
+      display: none;
+    }
+
+    .choose>.wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    .choose .section-head h2 {
+      color: var(--navy-deep);
+    }
+
+    .choose .section-head p {
+      color: var(--slate);
+    }
+
+    .choose-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 640px) {
+      .choose-grid {
+        grid-template-columns: 1fr;
+        /* Stack columns on mobile */
+      }
+    }
+
+    @media (min-width:820px) {
+      .choose-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .choose-card {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      transition: all .3s ease;
+    }
+
+    .choose-card:hover {
+      transform: translateY(-4px);
+      background: #ffffff;
+      border-color: rgba(204, 161, 10, 0.25);
+      box-shadow: 0 12px 24px rgba(15, 30, 54, 0.06);
+    }
+
+    .choose-card .icon-badge {
+      background: rgba(204, 161, 10, 0.08);
+      color: var(--gold);
+    }
+
+    .choose-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .choose-card-header .icon-badge {
+      margin-bottom: 0;
+      flex-shrink: 0;
+    }
+
+    .choose-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy-deep);
+    }
+
+    .choose-card p {
+      font-size: 13.5px;
+      color: var(--slate);
+      margin-top: 8px;
+      line-height: 1.6;
+    }
+
+    .icon-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue-bright), var(--navy));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      margin-bottom: 18px;
+    }
+
+    /* ---------- Georgia & University Images Gallery ---------- */
+    .gallery-section {
+      background: var(--navy-deep);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gallery-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('georgia-tbilisi.png') center center / cover no-repeat;
+      opacity: 0.16;
+      z-index: 0;
+    }
+
+    .gallery-section>.wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    .gallery-section .section-head h2 {
+      color: #ffffff;
+    }
+
+    .gallery-section .section-head p {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .gallery-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 576px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      background: #fff;
+      transition: transform 0.3s ease;
+      height: 250px;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-4px);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 85%);
+      padding: 20px 16px 12px 16px;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* ---------- Programs ---------- */
+    .programs {
+      background: #fff;
+    }
+
+    .prog-grid {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width:768px) {
+      .prog-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .prog-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: #fff;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+      position: relative;
+      padding-top: 4px;
+    }
+
+    .prog-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--gold);
+      opacity: 0.8;
+    }
+
+    .prog-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+      box-shadow: 0 12px 30px rgba(11, 30, 54, 0.1);
+    }
+
+    .prog-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 4px;
+      flex-wrap: wrap;
+    }
+
+    .prog-category-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      display: inline-block;
+      margin-bottom: 0;
+      padding-top: 4px;
+    }
+
+    .prog-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .prog-body h3 {
+      font-size: 17px;
+      color: var(--navy-deep);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-top: 4px;
+    }
+
+    .prog-duration {
+      align-self: flex-start;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+      color: var(--navy-deep);
+      font-weight: 800;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 5px 10px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(204, 161, 10, 0.15);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 0;
+      flex-shrink: 0;
+    }
+
+    .prog-desc {
+      font-size: 13.5px;
+      color: var(--slate);
+      line-height: 1.6;
+    }
+
+    @media (min-width: 768px) {
+      .prog-header-row {
+        min-height: 32px;
+      }
+
+      .prog-body h3 {
+        min-height: 48px;
+      }
+
+      .prog-desc {
+        min-height: 68px;
+      }
+    }
+
+    .prog-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .prog-meta div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--ivory);
+      border-radius: 8px;
+      padding: 10px 14px;
+    }
+
+    .prog-meta .k {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--slate);
+      font-weight: 600;
+    }
+
+    .prog-meta .v {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy-deep);
+    }
+
+    .prog-body .btn {
+      margin-top: auto;
+    }
+
+    /* ---------- Tuition ---------- */
+    .tuition {
+      background: var(--navy-deep);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tuition::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('georgia-tbilisi.png') center center / cover no-repeat;
+      opacity: 0.16;
+      z-index: 0;
+    }
+
+    .tuition>.wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    .tuition .section-head h2 {
+      color: #ffffff;
+    }
+
+    .tuition .section-head p {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .fee-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width:768px) {
+      .fee-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .fee-card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 30px 26px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-card);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fee-card.highlight {
+      border: 2px solid var(--gold);
+    }
+
+    .fee-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 100px;
+      white-space: nowrap;
+    }
+
+    .fee-program-name {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .fee-degree-type {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy-deep);
+    }
+
+    .fee-amount-inr {
+      font-size: 13px;
+      color: var(--slate);
+      margin-top: 2px;
+    }
+
+    .fee-amount-usd {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--navy-deep);
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .fee-amount-usd span {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--slate);
+    }
+
+    .fee-divider {
+      height: 1px;
+      background: var(--line);
+      margin: 6px 0;
+    }
+
+    .fee-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      font-size: 13.5px;
+    }
+
+    .fee-row .k {
+      color: var(--slate);
+    }
+
+    .fee-row .v {
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .fee-row .v.green {
+      color: #1a8a4a;
+    }
+
+    .fee-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .fee-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 100px;
+      background: var(--ivory);
+      color: var(--slate);
+      border: 1px solid var(--line);
+    }
+
+    /* ---------- Scholarship Banner ---------- */
+    .scholarship-section {
+      background: #ffffff;
+      color: var(--ink);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .scholarship-bg-img {
+      display: none;
+    }
+
+    .scholarship-section>.wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    .scholarship-grid {
+      display: grid;
+      gap: 28px;
+    }
+
+    @media (min-width:860px) {
+      .scholarship-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+      }
+    }
+
+    .scholarship-amount {
+      font-size: clamp(48px, 8vw, 72px);
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .scholarship-label {
+      font-size: 16px;
+      color: var(--slate);
+      margin-top: 8px;
+    }
+
+    .scholarship-points {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .scholarship-point {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .scholarship-point svg {
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .scholarship-cta-card {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      color: var(--ink);
+    }
+
+    .scholarship-cta-card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--navy-deep);
+    }
+
+    .scholarship-cta-card p {
+      font-size: 14px;
+      color: var(--slate);
+      margin-bottom: 22px;
+    }
+
+    .scholarship-cta-card .fee-row {
+      color: var(--ink) !important;
+      border-bottom: 1px dashed var(--line) !important;
+    }
+
+    .scholarship-cta-card .fee-row span {
+      color: var(--slate);
+    }
+
+    .scholarship-cta-card .fee-row span:last-child {
+      color: var(--navy-deep);
+    }
+
+    .scholarship-cta-card .fee-row:nth-child(2) span:last-child {
+      color: #1a8a4a !important;
+      /* Green for scholarship deduction */
+    }
+
+    /* ---------- Improved Highly Attractive Journey Section ---------- */
+    .journey-section {
+      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+      position: relative;
+    }
+
+    .journey-grid {
+      display: grid;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    @media (min-width: 992px) {
+      .journey-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: center;
+      }
+    }
+
+    .journey-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .journey-info-item {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--line);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 20px;
+      box-shadow: var(--shadow-card);
+      transition: all 0.3s ease;
+    }
+
+    .journey-info-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(15, 30, 54, 0.06);
+      border-color: rgba(204, 161, 10, 0.25);
+    }
+
+    .journey-info-icon-wrapper {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      background: rgba(204, 161, 10, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+    }
+
+    .journey-info-text h4 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--navy-deep);
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .journey-info-text p {
+      font-size: 14px;
+      color: var(--slate);
+      margin-top: 6px;
+      line-height: 1.55;
+    }
+
+    .journey-card-highlighted {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 2px solid var(--gold);
+      padding: 40px 30px;
+      box-shadow: 0 20px 45px rgba(204, 161, 10, 0.12);
+      text-align: center;
+    }
+
+    .journey-card-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--gold);
+      letter-spacing: 0.1em;
+      margin-bottom: 12px;
+    }
+
+    .journey-badge-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .journey-badge {
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      border-radius: 100px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy-deep);
+    }
+
+    .journey-details-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+
+    .journey-detail-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14.5px;
+      border-bottom: 1px dashed var(--line);
+      padding-bottom: 10px;
+    }
+
+    .journey-detail-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .journey-detail-row span {
+      color: var(--slate);
+    }
+
+    .journey-detail-row strong {
+      color: var(--navy-deep);
+      font-weight: 700;
+    }
+
+    /* ---------- Contact ---------- */
+    .contact {
+      background: var(--navy-deep);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('georgia-tbilisi.png') center center / cover no-repeat;
+      opacity: 0.16;
+      z-index: 0;
+    }
+
+    .contact>.wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: 36px;
+    }
+
+    @media (min-width:960px) {
+      .contact-grid {
+        grid-template-columns: 0.85fr 1.15fr;
+        align-items: start;
+      }
+    }
+
+    .contact-info h2 {
+      color: #fff;
+      font-size: clamp(26px, 4vw, 36px);
+    }
+
+    .contact-info p {
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 12px;
+      font-size: 15px;
+      max-width: 420px;
+      line-height: 1.6;
+    }
+
+    .contact-points {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-points div {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .contact-points svg {
+      color: var(--gold-light);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .contact-points a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .contact-points a:hover {
+      color: var(--gold-light);
+    }
+
+    .form-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      backdrop-filter: blur(16px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-row {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 1fr;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width:560px) {
+      .form-row.two {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: .03em;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 7px;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      font-size: 14.5px;
+      font-family: inherit;
+      transition: border-color .2s ease, background .2s ease;
+    }
+
+    .field select option {
+      color: #111;
+    }
+
+    .field input::placeholder {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--gold-light);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .checkline {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin: 18px 0 22px;
+    }
+
+    .checkline input {
+      margin-top: 3px;
+      accent-color: var(--gold);
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .checkline label {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.5;
+    }
+
+    /* ---------- Modal Popup (Thank You Screen) ---------- */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 34, 61, 0.65);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-content {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 40px 30px;
+      max-width: 480px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 25px 60px rgba(6, 16, 31, 0.25);
+      transform: translateY(-30px);
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      border: 3px solid var(--gold);
+    }
+
+    .modal-overlay.active .modal-content {
+      transform: translateY(0);
+    }
+
+    .modal-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: rgba(242, 128, 31, 0.1);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px auto;
+    }
+
+    .modal-content h3 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--navy-deep);
+      margin-bottom: 12px;
+    }
+
+    .modal-content p {
+      font-size: 15px;
+      color: var(--slate);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background: #06101f;
+      color: rgba(255, 255, 255, 0.6);
+      padding: 64px 0 0;
+      border-top: 3px solid var(--gold);
+    }
+
+    .foot-grid {
+      display: grid;
+      gap: 40px;
+      grid-template-columns: 1fr;
+      padding-bottom: 48px;
+    }
+
+    @media (min-width:760px) {
+      .foot-grid {
+        grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      }
+    }
+
+    footer h4 {
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .foot-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 13.5px;
+    }
+
+    .foot-list a {
+      color: rgba(255, 255, 255, 0.55);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .foot-list a:hover {
+      color: var(--gold);
+    }
+
+    .foot-list span {
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .foot-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.6);
+      line-height: 1.5;
+    }
+
+    .foot-contact-item svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--gold);
+    }
+
+    .foot-contact-item a {
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .foot-contact-item a:hover {
+      color: var(--gold);
+    }
+
+    .foot-social {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .foot-social a {
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.5);
+      transition: background .2s, color .2s, border-color .2s;
+    }
+
+    .foot-social a:hover {
+      background: var(--gold);
+      color: #fff;
+      border-color: var(--gold);
+    }
+
+    .foot-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      margin-top: 40px;
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    /* ---------- Floating Event Notification Widget ---------- */
+    @keyframes floatBob {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes pulseRing {
+      0% {
+        transform: scale(1);
+        opacity: 0.8;
+      }
+
+      70% {
+        transform: scale(2.2);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(2.2);
+        opacity: 0;
+      }
+    }
+
+    @keyframes pulseDot {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.25);
+      }
+    }
+
+    .event-float-btn {
+      position: fixed;
+      bottom: 90px;
+      right: 22px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #0b1e36 0%, #1a3a60 100%);
+      color: #fff;
+      border-radius: 50px;
+      padding: 12px 18px 12px 14px;
+      box-shadow: 0 8px 28px rgba(6, 16, 31, 0.4), 0 2px 8px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      animation: floatBob 3.5s ease-in-out infinite;
+      transition: box-shadow .3s ease, transform .25s ease;
+      max-width: 280px;
+    }
+
+    .event-float-btn:hover {
+      box-shadow: 0 14px 40px rgba(6, 16, 31, 0.55), 0 4px 12px rgba(0, 0, 0, 0.25);
+      transform: translateY(-3px) !important;
+      animation-play-state: paused;
+    }
+
+    .event-float-icon {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .event-float-icon svg {
+      color: #fff;
+    }
+
+    .event-float-pulse {
+      position: absolute;
+      inset: -1px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.7;
+      animation: pulseRing 2s ease-out infinite;
+      z-index: -1;
+    }
+
+    .event-float-dot {
+      position: absolute;
+      top: -2px;
+      right: -2px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ef4444;
+      border: 2px solid #fff;
+      animation: pulseDot 1.4s ease-in-out infinite;
+    }
+
+    .event-float-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .event-float-label {
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    .event-float-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.3;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .event-float-meta {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.6);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 1px;
+    }
+
+    .event-float-close {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #64748b;
+      color: #fff;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      line-height: 1;
+      border: 2px solid #fff;
+      z-index: 10;
+      transition: background .2s;
+    }
+
+    .event-float-close:hover {
+      background: #ef4444;
+    }
+
+    /* ---------- Floating Social Media Sidebar ---------- */
+    .float-social-bar {
+      position: fixed;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 55;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .float-social-link {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0;
+      text-decoration: none;
+      overflow: hidden;
+      height: 48px;
+      border-radius: 8px 0 0 8px;
+      padding: 0 14px;
+      transition: width 0.35s cubic-bezier(.4, 0, .2, 1), padding 0.35s ease;
+      width: 48px;
+      position: relative;
+    }
+
+    .float-social-link .fs-label {
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      opacity: 0;
+      width: 0;
+      overflow: hidden;
+      transition: opacity 0.25s ease, width 0.35s ease;
+      color: #fff;
+      letter-spacing: 0.04em;
+    }
+
+    .float-social-link:hover .fs-label {
+      opacity: 1;
+      width: 80px;
+    }
+
+    .float-social-link:hover {
+      width: 138px;
+      padding: 0 14px;
+    }
+
+    .float-social-link svg {
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+
+    .float-social-link:hover svg {
+      transform: scale(1.15);
+    }
+
+    .float-social-fb {
+      background: #1877f2;
+      margin-bottom: 3px;
+    }
+
+    .float-social-ig {
+      background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      margin-bottom: 3px;
+    }
+
+    .float-social-wa {
+      background: #25d366;
+    }
+
+    .float-social-link svg {
+      color: #fff;
+    }
+
+    @media (max-width: 600px) {
+      .float-social-bar {
+        top: auto;
+        bottom: 140px;
+        transform: none;
+        flex-direction: column;
+        gap: 4px;
+        right: auto;
+        left: 0;
+        /* Position social links on the left side of mobile */
+      }
+
+      .float-social-link {
+        width: 40px;
+        height: 40px;
+        border-radius: 0 6px 6px 0;
+        /* Rounded on the right, flat on the left edge */
+        padding: 0 10px;
+      }
+
+      .float-social-link:hover {
+        width: 40px;
+        padding: 0 10px;
+      }
+
+      .float-social-link .fs-label {
+        display: none;
+      }
+    }
+
+    /* ---------- Scroll To Top Button ---------- */
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 90px;
+      left: 22px;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--navy-deep);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(11, 30, 54, 0.2);
+      cursor: pointer;
+      z-index: 998;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+    }
+
+    #scrollTopBtn.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    #scrollTopBtn:hover {
+      background: var(--gold);
+      color: var(--navy-deep);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(204, 161, 10, 0.3);
+    }
+
+    @media (max-width: 600px) {
+      .event-float-btn {
+        display: flex !important;
+        /* Force display on mobile */
+        opacity: 1 !important;
+        /* Force visibility */
+        visibility: visible !important;
+        bottom: 80px;
+        right: 14px;
+        padding: 10px 14px 10px 10px;
+      }
+
+      .event-float-title {
+        font-size: 12px;
+      }
+
+      .event-float-icon {
+        width: 36px;
+        height: 36px;
+      }
+
+      #scrollTopBtn {
+        bottom: 80px;
+        left: 14px;
+        width: 40px;
+        height: 40px;
+      }
+    }
+
+    /* ---------- Sticky mobile CTA ---------- */
+    .sticky-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 70;
+      background: linear-gradient(135deg, var(--blue-bright), var(--navy) 75%);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 -10px 30px rgba(6, 16, 31, 0.5);
+    }
+
+    .sticky-cta .txt {
+      color: #fff;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .sticky-cta .txt b {
+      display: block;
+      font-size: 13.5px;
+    }
+
+    .sticky-cta .txt span {
+      font-size: 11px;
+      color: var(--gold-light);
+    }
+
+    .sticky-cta .btn {
+      padding: 11px 18px;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 360px) {
+      .sticky-cta {
+        padding: 10px 12px;
+      }
+
+      .sticky-cta .txt b {
+        font-size: 12px;
+      }
+
+      .sticky-cta .txt span {
+        display: none;
+      }
+
+      .sticky-cta .btn {
+        padding: 9px 14px;
+        font-size: 12px;
+      }
+    }
+
+    @media (min-width:900px) {
+      .sticky-cta {
+        display: none;
+      }
+    }
+
+    body {
+      padding-bottom: 74px;
+    }
+
+    @media (min-width:900px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    /* ---------- Reveal animation ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------- Utility ---------- */
+    .divider-fade {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: .3;
+      margin: 0 auto;
+      width: 80%;
+    }
+
+    /* ---------- Form Validation Error Styles ---------- */
+    .field.error input,
+    .field.error select {
+      border-color: #ef4444 !important;
+      background: rgba(239, 68, 68, 0.05) !important;
+    }
+
+    .field-error-msg {
+      color: #ef4444;
+      font-size: 11px;
+      margin-top: 4px;
+      font-weight: 600;
+      display: block;
+    }
+
+    .form-submit-error {
+      color: #ef4444;
+      font-size: 13.5px;
+      margin-bottom: 16px;
+      font-weight: 600;
+      text-align: center;
+      background: rgba(239, 68, 68, 0.08);
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(239, 68, 68, 0.2);
+      line-height: 1.4;
+    }
+
+    .checkline.error label {
+      color: #ef4444 !important;
+      font-weight: 600;
+    }
+
+    /* =============================================
+       COMPREHENSIVE RESPONSIVE OVERRIDES
+       Mobile-first: 320px → 767px → 1199px → 1920px
+       ============================================= */
+
+    /* ---- Global overflow guard ---- */
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+    *, *::before, *::after {
+      max-width: 100%;
+    }
+    img, svg, video, canvas, iframe {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* ---- Tablet: 768px – 1199px ---- */
+    @media (min-width: 768px) and (max-width: 1199px) {
+      .wrap {
+        padding: 0 32px;
+      }
+      .section-pad {
+        padding: 70px 0;
+      }
+      .section-head {
+        margin-bottom: 40px;
+      }
+
+      /* Nav */
+      .nav-phone-link {
+        display: none;
+      }
+      #nav-tuition {
+        font-size: 13px;
+        padding-left: 14px;
+      }
+      #nav-apply {
+        padding: 9px 18px;
+        font-size: 13px;
+      }
+
+      /* Hero */
+      .new-hero-left-content {
+        width: 52%;
+      }
+      .new-hero-visual-bleed {
+        width: 50%;
+      }
+      .new-hero-headline {
+        font-size: clamp(24px, 3.2vw, 36px);
+      }
+      .mit-opportunity-banner {
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 20px 24px;
+      }
+      .mit-opp-col.opp-col-1 {
+        flex: 0 0 auto;
+      }
+      .mit-opp-divider {
+        display: none;
+      }
+
+      /* Partners banner */
+      .partners-logos-wrap {
+        gap: 20px;
+      }
+      .partner-logo-circle {
+        width: 46px;
+        height: 46px;
+      }
+
+      /* Highlight card */
+      .highlight-card {
+        grid-template-columns: 1fr 0.85fr;
+      }
+      .h-card-left, .h-card-right {
+        padding: 30px 24px;
+      }
+      .pricing-free-badge {
+        font-size: 30px;
+      }
+
+      /* About unified grid */
+      .about-unified-grid {
+        grid-template-columns: 1fr 1fr !important;
+      }
+      .card-3 {
+        grid-column: auto !important;
+        grid-row: auto !important;
+      }
+      .card-4, .card-5, .card-6, .card-7, .card-8 {
+        grid-column: auto !important;
+        grid-row: auto !important;
+      }
+
+      /* Premium callout */
+      .premium-callout-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      /* Choose grid */
+      .choose-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      /* Gallery */
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gallery-item {
+        height: 220px;
+      }
+
+      /* Programs */
+      .prog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      /* Fee grid */
+      .fee-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      /* Contact grid */
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-card {
+        padding: 28px 24px;
+      }
+
+      /* Scholarship */
+      .scholarship-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* Journey */
+      .journey-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* Footer */
+      .foot-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+
+    /* ---- Mobile: max 767px ---- */
+    @media (max-width: 767px) {
+      /* Base spacing */
+      .wrap {
+        padding: 0 16px;
+      }
+      .section-pad {
+        padding: 52px 0;
+      }
+      .section-head {
+        margin-bottom: 30px;
+      }
+      .section-head h2 {
+        font-size: clamp(22px, 6vw, 28px);
+      }
+      .section-head p {
+        font-size: 14px;
+      }
+
+      /* Nav */
+      .nav .wrap {
+        height: 64px;
+        padding: 0 14px;
+      }
+      .brand img {
+        height: 38px;
+      }
+      .nav-phone-link {
+        display: none !important;
+      }
+      #nav-tuition {
+        display: none !important;
+      }
+      #nav-apply {
+        padding: 9px 16px;
+        font-size: 13px;
+      }
+
+      /* Hero – stack image above text */
+      .new-hero-sec {
+        flex-direction: column;
+        overflow: hidden;
+      }
+      .new-hero-wrap {
+        padding-top: 20px;
+        padding-bottom: 28px;
+        position: relative;
+        z-index: 10;
+      }
+      .new-hero-left-content {
+        width: 100%;
+        padding-bottom: 0;
+      }
+      .new-hero-visual-bleed {
+        position: relative !important;
+        width: 100% !important;
+        height: 240px !important;
+        order: -1;
+      }
+      .curved-border-gold {
+        clip-path: none !important;
+        border-radius: 0 !important;
+      }
+      .curved-visual-wrapper {
+        left: 0 !important;
+        width: 100% !important;
+        clip-path: none !important;
+        border-radius: 0 !important;
+      }
+      .new-hero-headline {
+        font-size: clamp(22px, 7.5vw, 32px);
+        margin-bottom: 12px;
+      }
+      .headline-gold-line {
+        width: 56px;
+        height: 3px;
+        margin-bottom: 18px;
+      }
+      .georgia-badge-card {
+        padding: 10px 14px;
+        gap: 12px;
+        max-width: 100%;
+        border-radius: 30px;
+      }
+      .georgia-badge-text {
+        font-size: 12.5px;
+      }
+
+      /* Association card */
+      .association-card-container {
+        max-width: 100%;
+        margin-bottom: 18px;
+      }
+      .association-card {
+        padding: 16px 14px 0 14px;
+      }
+      .association-logos {
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+      .association-logo-item img {
+        max-height: 66px;
+      }
+      .association-logo-martin {
+        max-height: 76px !important;
+        transform: scale(1.0);
+      }
+      .association-divider {
+        height: 56px;
+      }
+      .association-banner {
+        width: calc(100% + 28px) !important;
+        margin-left: -14px !important;
+        margin-right: -14px !important;
+        font-size: 9.5px;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      /* MIT opportunity banner */
+      .mit-opportunity-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px 16px;
+        gap: 14px;
+        margin-top: 24px;
+        border-radius: 14px;
+      }
+      .mit-opp-divider {
+        display: none;
+      }
+      .mit-opp-col.opp-col-1 {
+        flex: none;
+        width: 100%;
+      }
+      .opp-description {
+        font-size: 12px;
+      }
+
+      /* Partners logos banner */
+      .partners-logos-banner {
+        overflow: hidden;
+      }
+      .partners-logos-wrap {
+        flex-direction: row;
+        gap: 10px;
+        flex-wrap: nowrap;
+        padding: 0 14px;
+        justify-content: flex-start;
+      }
+      .partners-logos-left {
+        flex-shrink: 0;
+        gap: 6px;
+      }
+      .partner-logo-circle {
+        width: 40px;
+        height: 40px;
+      }
+      .partner-logo-line {
+        width: 16px;
+      }
+      .partners-logos-right {
+        min-width: 0;
+        overflow: hidden;
+      }
+      .marquee-text {
+        font-size: 13px;
+      }
+
+      /* Countdown */
+      .hero-countdown {
+        margin-top: 18px;
+      }
+      .cd-card {
+        min-width: 54px;
+        padding: 8px 6px;
+      }
+      .cd-card span {
+        font-size: 17px;
+      }
+
+      /* Highlight details */
+      .highlight-details-sec {
+        padding: 44px 0;
+      }
+      .highlight-card {
+        grid-template-columns: 1fr !important;
+        overflow: visible;
+      }
+      .h-card-left {
+        padding: 24px 18px;
+      }
+      .h-card-right {
+        padding: 24px 18px;
+        border-radius: var(--radius-md);
+      }
+      .h-info-content p {
+        font-size: 15px;
+      }
+      .pricing-free-badge {
+        font-size: 26px;
+        gap: 6px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .btn-pricing-register {
+        padding: 11px 18px;
+        font-size: 13px;
+      }
+
+      /* About event unified grid */
+      .about-unified-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .card-1, .card-2, .card-3, .card-4, .card-5,
+      .card-6, .card-7, .card-8 {
+        grid-column: auto !important;
+        grid-row: auto !important;
+      }
+      .about-speaker-img-wrap {
+        height: 200px;
+      }
+      .about-speaker-info {
+        padding: 18px 16px;
+      }
+
+      /* Premium callout grid */
+      .premium-callout-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .premium-callout-card {
+        padding: 20px 16px;
+      }
+
+      /* About highlights grids */
+      .about-highlights-grid-left,
+      .about-highlights-grid-right {
+        grid-template-columns: 1fr !important;
+        grid-template-rows: auto !important;
+      }
+
+      /* Choose section */
+      .choose-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .choose-card {
+        padding: 20px 16px;
+      }
+
+      /* Gallery */
+      .gallery-grid {
+        grid-template-columns: 1fr !important;
+        gap: 14px;
+      }
+      .gallery-item {
+        height: 200px;
+      }
+
+      /* Programs grid */
+      .prog-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .prog-body {
+        padding: 18px 16px;
+      }
+      .prog-body h3 {
+        min-height: auto !important;
+      }
+      .prog-header-row {
+        min-height: auto !important;
+      }
+      .prog-desc {
+        min-height: auto !important;
+      }
+
+      /* Fee / Tuition grid */
+      .fee-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .fee-card {
+        padding: 26px 18px;
+      }
+
+      /* Scholarship */
+      .scholarship-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .scholarship-cta-card {
+        padding: 22px 18px;
+      }
+
+      /* Journey */
+      .journey-grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px;
+      }
+      .journey-info-item {
+        grid-template-columns: auto 1fr;
+        gap: 14px;
+        padding: 18px 16px;
+      }
+      .journey-card-highlighted {
+        padding: 28px 20px;
+      }
+      .journey-badge-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+
+      /* Contact section */
+      .contact-grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px;
+      }
+      .contact-info p {
+        max-width: 100%;
+      }
+      .form-card {
+        padding: 22px 16px;
+      }
+      .form-row.two {
+        grid-template-columns: 1fr !important;
+      }
+
+      /* Footer */
+      .foot-grid {
+        grid-template-columns: 1fr !important;
+        gap: 28px;
+        padding-bottom: 32px;
+      }
+      .foot-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 6px;
+        padding-top: 16px;
+      }
+      footer {
+        padding: 40px 0 0;
+      }
+
+      /* Floating social bar */
+      .float-social-bar {
+        top: auto !important;
+        bottom: 130px !important;
+        transform: none !important;
+        right: auto !important;
+        left: 0 !important;
+        gap: 4px;
+      }
+      .float-social-link {
+        width: 40px !important;
+        height: 40px !important;
+        border-radius: 0 6px 6px 0 !important;
+        padding: 0 10px !important;
+      }
+      .float-social-link:hover {
+        width: 40px !important;
+        padding: 0 10px !important;
+      }
+      .float-social-link .fs-label {
+        display: none !important;
+      }
+
+      /* Floating event button */
+      .event-float-btn {
+        display: flex !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        bottom: 76px;
+        right: 12px;
+        left: auto;
+        padding: 10px 13px 10px 10px;
+        max-width: calc(100vw - 80px);
+        border-radius: 40px;
+      }
+      .event-float-title {
+        font-size: 12px;
+      }
+      .event-float-icon {
+        width: 36px;
+        height: 36px;
+      }
+
+      /* Scroll top button */
+      #scrollTopBtn {
+        bottom: 76px;
+        left: 12px;
+        width: 40px;
+        height: 40px;
+      }
+
+      /* Sticky bottom CTA */
+      .sticky-cta {
+        padding: 12px 14px;
+        gap: 10px;
+      }
+      .sticky-cta .txt b {
+        font-size: 13px;
+      }
+      .sticky-cta .btn {
+        padding: 10px 16px;
+        font-size: 13px;
+      }
+
+      /* Buttons full-width in CTA contexts */
+      .btn-block-mobile {
+        width: 100%;
+        justify-content: center;
+      }
+
+      /* Section padding for body bottom */
+      body {
+        padding-bottom: 68px;
+      }
+    }
+
+    /* ---- Small mobile: max 480px ---- */
+    @media (max-width: 480px) {
+      .new-hero-visual-bleed {
+        height: 200px !important;
+      }
+      .new-hero-headline {
+        font-size: clamp(20px, 7vw, 26px);
+      }
+      .georgia-badge-icon {
+        width: 38px;
+        height: 38px;
+      }
+      .mit-opp-icon {
+        width: 36px;
+        height: 36px;
+      }
+      .mit-opp-icon svg {
+        width: 18px;
+        height: 18px;
+      }
+      .gallery-item {
+        height: 180px;
+      }
+      .event-float-btn {
+        max-width: calc(100vw - 70px);
+        padding: 9px 11px 9px 9px;
+      }
+      .event-float-meta {
+        display: none;
+      }
+      .pricing-free-badge {
+        font-size: 22px;
+      }
+      .scholarship-amount {
+        font-size: clamp(40px, 10vw, 58px);
+      }
+      .journey-card-highlighted {
+        padding: 22px 14px;
+      }
+    }
+
+    /* ---- Extra small: max 375px ---- */
+    @media (max-width: 375px) {
+      .wrap {
+        padding: 0 12px;
+      }
+      .association-banner {
+        width: calc(100% + 24px) !important;
+        margin-left: -12px !important;
+        margin-right: -12px !important;
+        font-size: 8.5px;
+        gap: 6px;
+      }
+      .new-hero-headline {
+        font-size: 20px;
+      }
+      .pricing-free-badge {
+        font-size: 20px;
+        gap: 4px;
+      }
+      .sticky-cta .txt span {
+        display: none;
+      }
+      .sticky-cta {
+        padding: 10px 12px;
+      }
+      .sticky-cta .btn {
+        padding: 9px 13px;
+        font-size: 12px;
+      }
+      .event-float-btn {
+        right: 8px;
+        max-width: calc(100vw - 66px);
+      }
+      #scrollTopBtn {
+        left: 8px;
+      }
+    }
+
+    /* ---- Min 320px safety floor ---- */
+    @media (max-width: 320px) {
+      .event-float-btn {
+        padding: 8px 10px 8px 8px;
+        gap: 8px;
+      }
+      .event-float-text {
+        max-width: 120px;
+      }
+      .event-float-title {
+        font-size: 11px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 120px;
+      }
+      .cd-card {
+        min-width: 46px;
+      }
+      .cd-card span {
+        font-size: 15px;
+      }
+    }
+
+    /* ---- Desktop: 1200px+ preserve & enhance ---- */
+    @media (min-width: 1200px) {
+      .section-pad {
+        padding: 90px 0;
+      }
+      .about-unified-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .choose-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .prog-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .fee-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .foot-grid {
+        grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      }
+    }
+
+    /* ---- Wide desktop: 1440px+ ---- */
+    @media (min-width: 1440px) {
+      :root {
+        --container: 1280px;
+      }
+    }
+
+    /* ---- Ultra-wide: 1920px ---- */
+    @media (min-width: 1920px) {
+      :root {
+        --container: 1400px;
+      }
+      .section-pad {
+        padding: 100px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav">
+    <div class="wrap">
+      <div class="brand">
+        <img src="logo-gahana.png" alt="Gahana Study Abroad">
+      </div>
+      <div class="nav-cta-group">
+        <a href="tel:+917416822551" class="nav-phone-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span class="nav-phone-text">+91 74168 22551</span>
+        </a>
+        <a href="#tuition" class="nav-cta" id="nav-tuition">Programs &amp; Fees</a>
+        <a href="#contact" class="btn btn-gold btn-sm nav-cta" id="nav-apply">Register Now →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ NEW HERO SECTION ============ -->
+  <section class="new-hero-sec">
+    <!-- Bleed container for the right visual (positioned absolute to stretch to edge) -->
+    <div class="new-hero-visual-bleed reveal">
+      <div class="curved-border-gold"></div>
+      <div class="curved-visual-wrapper">
+        <div class="curved-visual-img"></div>
+      </div>
+    </div>
+
+    <div class="wrap new-hero-wrap">
+      <!-- LEFT COLUMN CONTENT -->
+      <div class="new-hero-left-content">
+
+        <!-- Association Card -->
+        <div class="association-card-container">
+          <div class="association-eyebrow">IN ASSOCIATION WITH</div>
+          <div class="association-card">
+            <div class="association-logos">
+              <div class="association-logo-item">
+                <img class="association-logo-martin" src="logo-martin-borderless.png"
+                  alt="Martin Trust Centre for MIT Entrepreneurship">
+              </div>
+              <div class="association-divider"></div>
+              <div class="association-logo-item">
+                <img src="logo-seu-borderless.png" alt="SEU Georgian National University">
+              </div>
+            </div>
+            <div class="association-banner">
+              <span>MARTIN TRUST CENTRE</span>
+              <span class="association-banner-divider">|</span>
+              <span>SEU UNIVERSITY</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="new-hero-headline">
+          Study in Europe.<br>
+          <span style="font-weight: 800;">Experience <span class="text-mit-red">MIT QS #1.</span></span><br>
+          Build Your Global Future.
+        </h1>
+
+        <!-- Gold Horizontal Accent Line -->
+        <div class="headline-gold-line"></div>
+
+        <!-- Georgia Description Card -->
+        <div class="georgia-badge-card">
+          <div class="georgia-badge-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="georgia-badge-text">
+            Georgia is known for its high-quality European education, safe student environment, affordable tuition, and
+            globally recognized degrees.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Opportunity Overlay Banner (full wrap width below the columns) -->
+      <div class="mit-opportunity-banner reveal">
+        <!-- Col 1 -->
+        <div class="mit-opp-col opp-col-1">
+          <div class="mit-opp-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <div class="opp-text-group">
+            <span class="opp-title">EXCLUSIVE</span>
+            <span class="opp-subtitle">MIT OPPORTUNITY</span>
+          </div>
+        </div>
+
+        <div class="mit-opp-divider"></div>
+
+        <!-- Col 2 -->
+        <div class="mit-opp-col">
+          <div class="mit-opp-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </div>
+          <p class="opp-description">
+            Every year, SEU University sends students on a <span class="highlight">fully funded 3-week StartMIT</span>
+            entrepreneurship program in Massachusetts, where they work alongside MIT students.
+          </p>
+        </div>
+
+        <div class="mit-opp-divider"></div>
+
+        <!-- Col 3 -->
+        <div class="mit-opp-col">
+          <div class="mit-opp-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <circle cx="10" cy="15" r="3" />
+              <path d="m14 18-2-2-2 2" />
+            </svg>
+          </div>
+          <p class="opp-description">
+            Earn dual certification from <span class="highlight">SEU University (Georgia)</span> and <span
+              class="highlight">MIT (Massachusetts Institute of Technology).</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners Logos Strip -->
+  <div class="partners-logos-banner">
+    <div class="wrap partners-logos-wrap">
+      <div class="partners-logos-left">
+        <div class="partner-logo-circle partner-logo-mit" title="MIT">
+          <img src="logo-mit-circle.png" alt="MIT Logo">
+        </div>
+        <div class="partner-logo-line"></div>
+        <div class="partner-logo-circle partner-logo-glean" title="Glean">
+          <img src="logo-glean-circle.png" alt="Glean Logo">
+        </div>
+        <div class="partner-logo-line"></div>
+        <div class="partner-logo-circle partner-logo-orbit" title="Orbit">
+          <img src="logo-orbit-circle.png" alt="Orbit Logo">
+        </div>
+      </div>
+      <div class="partners-logos-right">
+        <div class="marquee-track">
+          <div class="marquee-text">
+            <span class="text-red">SEU The No.1</span> <span class="text-blue">Georgian University Partners with Martin
+              Trust Centre for MIT Entrepreneurship</span>
+          </div>
+          <div class="marquee-text">
+            <span class="text-red">SEU The No.1</span> <span class="text-blue">Georgian University Partners with Martin
+              Trust Centre for MIT Entrepreneurship</span>
+          </div>
+          <div class="marquee-text">
+            <span class="text-red">SEU The No.1</span> <span class="text-blue">Georgian University Partners with Martin
+              Trust Centre for MIT Entrepreneurship</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============ HIGHLIGHTED EVENT DETAILS SECTION ============ -->
+  <section class="highlight-details-sec" id="highlight-event">
+    <div class="wrap">
+      <div class="highlight-card reveal">
+        <div class="h-card-left">
+          <div class="h-info-row">
+            <div class="h-info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <div class="h-info-content">
+              <h4>Date</h4>
+              <p>Will be announced soon</p>
+            </div>
+          </div>
+          <div class="h-info-row">
+            <div class="h-info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div class="h-info-content">
+              <h4>Venue Location</h4>
+              <p>Visakhapatnam</p>
+              <span>Detailed address will be shared post-registration</span>
+            </div>
+          </div>
+          <div class="h-info-row">
+            <div class="h-info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <div class="h-info-content">
+              <h4>Key Speaker</h4>
+              <p>Official SEU &amp; MIT University Professors</p>
+              <span>Exclusive session for registered students &amp; parents</span>
+            </div>
+          </div>
+        </div>
+        <div class="h-card-right">
+          <!-- IMMERSION PROGRAM Header -->
+          <div class="pricing-header-line">
+            <span class="pricing-header-title">Immersion Program</span>
+          </div>
+
+          <!-- Price Row -->
+          <div class="pricing-price-row">
+            <span class="crossed-price-spark sparks-left"></span>
+            <span class="crossed-price">USD 220</span>
+            <span class="crossed-price-spark sparks-right"></span>
+          </div>
+
+          <!-- FREE OF COST Badge -->
+          <div class="pricing-free-badge">
+            <span class="free-text-gold">FREE</span>
+            <span class="free-text-white">OF</span>
+            <span class="free-text-gold">COST</span>
+          </div>
+
+          <!-- Divider with Graduation Cap -->
+          <div class="pricing-divider-row">
+            <div class="pricing-divider-line"></div>
+            <div class="pricing-divider-circle">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div class="pricing-divider-line"></div>
+          </div>
+
+          <!-- Terms Text -->
+          <p class="pricing-terms">
+            Registration is mandatory<br>to <span class="gold-highlight">secure seats</span>
+          </p>
+
+          <!-- Register Instantly Button with Calendar Icon -->
+          <a href="#contact" class="btn btn-pricing-register">
+            <span class="btn-calendar-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </span>
+            <span class="btn-divider-pipe"></span>
+            <span class="btn-register-text">Register Instantly →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT EVENT (REDESIGNED) ============ -->
+  <section class="about-event section-pad" id="about">
+    <div class="wrap">
+
+      <!-- Top heading -->
+      <div class="section-head reveal" style="max-width:750px;margin-bottom:48px;">
+        <span class="eyebrow">About the Event</span>
+        <h2
+          style="font-size:clamp(26px,3.5vw,36px);font-weight:700;color:var(--navy-deep);line-height:1.2;margin-top:12px;">
+          Exclusive Immersion Program by SEU and MIT with the Official SEU and MIT University Professors</h2>
+        <p style="margin-top:14px;color:var(--slate);font-size:15.5px;line-height:1.7;">Join us for an exclusive
+          Immersion Program by SEU and MIT with the official SEU and MIT University Professors. Get complete
+          guidance on entrepreneurship fundamentals and fintech, participate in an 8-hour certification course for
+          undergraduate (UG) students,
+          and learn about building ideas at the intersection of AI and financial technology (FinTech). This premium
+          immersion program
+          (worth USD 220) is offered completely free of cost.</p>
+      </div>
+
+      <!-- Main grid layout - Row 1: Key Highlights & S      <!-- Unified 8-Card Highlights and Details Grid -->
+      <div class="about-unified-grid">
+
+        <!-- Card 1: MIT - MTC Scholarship (1/3 width) -->
+        <div class="premium-callout-card card-1 reveal">
+          <div class="premium-callout-header">
+            <div class="premium-callout-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <h3>MIT - MTC Scholarship</h3>
+          </div>
+          <div class="premium-callout-info">
+            <ul>
+              <li>Qualify for up to <strong>USD 12,850 in savings</strong> per student (Glean CSR).</li>
+              <li>Sponsored through the prestigious MIT - MTC (Martin Trust Center) Scholarship program.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 2: 3-Week MIT Program (1/3 width) -->
+        <div class="premium-callout-card card-2 reveal">
+          <div class="premium-callout-header">
+            <div class="premium-callout-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3>3-Week MIT Program</h3>
+          </div>
+          <div class="premium-callout-info">
+            <ul>
+              <li>SEU annually sends students on <strong>fully funded trips to Massachusetts, USA</strong>.</li>
+              <li>Spend three weeks working alongside MIT students in the <strong>StartMIT</strong> program.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 3: Speaker Card (1/3 width) -->
+        <div class="about-speaker-card card-3 reveal">
+          <div class="about-speaker-img-wrap">
+            <img src="seu-presenter.png" alt="MIT &amp; SEU Professors Presenting at SEU immersion program">
+            <div class="about-speaker-badge">Key Speaker Session</div>
+          </div>
+          <div class="about-speaker-info">
+            <h4>Official SEU &amp; MIT University Professors</h4>
+            <p>Get direct insights on entrepreneurship fundamentals, FinTech, AI innovation, and the exclusive MIT
+              partnership benefits at SEU University Georgia.</p>
+          </div>
+        </div>
+
+        <!-- Card 4: Entrepreneurship & FinTech (1/3 width) -->
+        <div class="premium-callout-card card-4 reveal">
+          <div class="premium-callout-header">
+            <div class="premium-callout-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3>Entrepreneurship &amp; FinTech</h3>
+          </div>
+          <div class="premium-callout-info">
+            <ul>
+              <li>Get complete guidance on entrepreneurship fundamentals.</li>
+              <li>Specialized training in financial technology (FinTech).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 5: 8-Hour Course Certification (1/3 width) -->
+        <div class="premium-callout-card card-5 reveal">
+          <div class="premium-callout-header">
+            <div class="premium-callout-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </div>
+            <h3>8-Hour Course Certification</h3>
+          </div>
+          <div class="premium-callout-info">
+            <ul>
+              <li>Official certification course from SEU &amp; MIT.</li>
+              <li>Designed specifically for undergraduate (UG) students.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 6: AI & FinTech Intersection (1/3 width) -->
+        <div class="premium-callout-card card-6 reveal">
+          <div class="premium-callout-header">
+            <div class="premium-callout-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3>AI &amp; FinTech Intersection</h3>
+          </div>
+          <div class="premium-callout-info">
+            <ul>
+              <li>Building next-generation ideas combining AI &amp; finance.</li>
+              <li>Practical modules on blockchain, coding, and algorithms.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 7: Free Immersion Program (1/2 width) -->
+        <div class="premium-callout-card card-7 reveal">
+          <div class="premium-callout-header">
+            <div class="premium-callout-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <h3>Free Immersion Program</h3>
+          </div>
+          <div class="premium-callout-info">
+            <ul>
+              <li>Premium academic immersion program worth USD 220.</li>
+              <li>Offered completely free of cost to registered candidates.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Card 8: Meet SEU & MIT Professors (1/2 width) -->
+        <div class="premium-callout-card card-8 reveal">
+          <div class="premium-callout-header">
+            <div class="premium-callout-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>Meet SEU &amp; MIT Professors</h3>
+          </div>
+          <div class="premium-callout-info">
+            <ul>
+              <li>Direct session with SEU &amp; MIT University Professors.</li>
+              <li>Get personal guidance on research, AI, and global careers.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAMPUS GALLERY ============ -->
+  <section class="gallery-section section-pad" id="gallery">
+    <div class="wrap">
+      <div class="section-head reveal center">
+        <span class="eyebrow">SEU University Experience</span>
+        <h2>State-of-the-Art European Campus</h2>
+        <p>Take a virtual look at Georgian National University SEU's modern infrastructure and active student immersion
+          program sessions.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="seu-aerial.png" alt="SEU Campus Aerial View">
+          <div class="gallery-caption">Tbilisi Campus Aerial Overview</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="seu-classroom.png" alt="Students in Lecture Hall at SEU">
+          <div class="gallery-caption">Interactive Classroom &amp; Lecture Sessions</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="seu-presenter.png" alt="Presenter at SEU immersion program">
+          <div class="gallery-caption">Immersion Sessions by Guest Academic Leaders</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE SEU ============ -->
+  <section class="choose section-pad" id="why-seu">
+    <div class="choose-bg-img" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="section-head reveal center">
+        <span class="eyebrow" style="color:var(--gold-light);">Why Choose SEU University?</span>
+        <h2 class="one-line-heading">Georgia's Top University for Indian Students</h2>
+        <p>SEU is Georgia's number one private university — fully English-taught, globally recognised, and
+          built around real-world careers.</p>
+      </div>
+      <div class="choose-grid">
+        <div class="choose-card reveal">
+          <div class="choose-card-header">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg></div>
+            <h3>Ranked &amp; Recognised</h3>
+          </div>
+          <ul>
+            <li>Georgia's number one ranked private university.</li>
+            <li>Accreditation recognized across entire Europe and internationally.</li>
+          </ul>
+        </div>
+        <div class="choose-card reveal">
+          <div class="choose-card-header">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg></div>
+            <h3>100% English Medium</h3>
+          </div>
+          <ul>
+            <li>All academic classes are fully taught in English.</li>
+            <li>No local language adjustments or learning curves needed.</li>
+          </ul>
+        </div>
+        <div class="choose-card reveal">
+          <div class="choose-card-header">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg></div>
+            <h3>Degree Valid Worldwide</h3>
+          </div>
+          <ul>
+            <li>Backed by our exclusive academic partnership with MIT.</li>
+            <li>Fully recognized across Europe, USA, and beyond.</li>
+            <li>Opens direct doors to jobs and further studies globally.</li>
+          </ul>
+        </div>
+        <div class="choose-card reveal">
+          <div class="choose-card-header">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18M9 21V9" />
+              </svg></div>
+            <h3>Job-Focused Courses</h3>
+          </div>
+          <ul>
+            <li>Curriculum is built with international employers in mind.</li>
+            <li>Students graduate with skills companies actually want to hire.</li>
+          </ul>
+        </div>
+        <div class="choose-card reveal">
+          <div class="choose-card-header">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              </svg></div>
+            <h3>MIT Partnership</h3>
+          </div>
+          <ul>
+            <li>Active academic and research collaboration with MIT.</li>
+            <li>Exposure to MIT-level thinking, faculty, and research culture.</li>
+          </ul>
+        </div>
+        <div class="choose-card reveal">
+          <div class="choose-card-header">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg></div>
+            <h3>Safe &amp; Affordable — Tbilisi</h3>
+          </div>
+          <ul>
+            <li>Tbilisi is highly safe, budget-friendly, and easy to settle in.</li>
+            <li>A great city to live and focus on studies without stress.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAMS & FEES ============ -->
+  <section class="tuition section-pad" id="tuition">
+    <div class="wrap">
+      <div class="section-head reveal center">
+        <span class="eyebrow">Undergraduate Programs</span>
+        <h2>3 Career-Ready Bachelor's Degrees</h2>
+        <p>English-medium bachelor's programs designed for the global job market — with MIT collaboration and a pathway
+          to international careers.</p>
+      </div>
+
+      <div class="prog-grid" style="margin-bottom:60px;">
+
+        <!-- BBA -->
+        <div class="prog-card reveal">
+          <div class="prog-body">
+            <div class="prog-header-row">
+              <span class="prog-category-label">Business &amp; Technology</span>
+            </div>
+            <h3>Bachelor of Business Administration (BBA)</h3>
+            <p class="prog-desc">Gain a solid foundation in business management, entrepreneurship, finance, and
+              marketing for global corporate leadership.</p>
+            <div class="prog-meta">
+              <div>
+                <div class="k">Duration</div>
+                <div class="v">4 Years</div>
+              </div>
+              <div>
+                <div class="k">Language</div>
+                <div class="v">English</div>
+              </div>
+              <div>
+                <div class="k">Scholarship</div>
+                <div class="v" style="color:#1a8a4a;">Up to USD 12,850</div>
+              </div>
+              <div>
+                <div class="k">Career</div>
+                <div class="v">Global Opportunities</div>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-gold btn-block btn-sm">Apply for This Program</a>
+          </div>
+        </div>
+
+        <!-- BS IT -->
+        <div class="prog-card reveal">
+          <div class="prog-body">
+            <div class="prog-header-row">
+              <span class="prog-category-label">AI &amp; Emerging Tech + Business &amp; Technology</span>
+            </div>
+            <h3>BS in Information Technology</h3>
+            <p class="prog-desc">Master software engineering, database systems, network security, web architecture, and
+              cloud computing technologies.</p>
+            <div class="prog-meta">
+              <div>
+                <div class="k">Duration</div>
+                <div class="v">4 Years</div>
+              </div>
+              <div>
+                <div class="k">Language</div>
+                <div class="v">English</div>
+              </div>
+              <div>
+                <div class="k">Scholarship</div>
+                <div class="v" style="color:#1a8a4a;">Up to USD 12,850</div>
+              </div>
+              <div>
+                <div class="k">Career</div>
+                <div class="v">Global Opportunities</div>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-gold btn-block btn-sm">Apply for This Program</a>
+          </div>
+        </div>
+
+        <!-- BS DS & AI -->
+        <div class="prog-card reveal">
+          <div class="prog-body">
+            <div class="prog-header-row">
+              <span class="prog-category-label">AI &amp; Emerging Tech</span>
+            </div>
+            <h3>BS in Data Science &amp; Artificial Intelligence</h3>
+            <p class="prog-desc">Learn machine learning algorithms, big data analytics, statistical modeling, and modern
+              neural network engineering.</p>
+            <div class="prog-meta">
+              <div>
+                <div class="k">Duration</div>
+                <div class="v">4 Years</div>
+              </div>
+              <div>
+                <div class="k">Language</div>
+                <div class="v">English</div>
+              </div>
+              <div>
+                <div class="k">Scholarship</div>
+                <div class="v" style="color:#1a8a4a;">Up to USD 12,850</div>
+              </div>
+              <div>
+                <div class="k">Career</div>
+                <div class="v">Global Opportunities</div>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-gold btn-block btn-sm">Apply for This Program</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Fee Table -->
+      <div class="section-head reveal center" style="margin-bottom:32px;">
+        <span class="eyebrow">Undergraduate Programs &amp; Tuition Fees</span>
+        <h2 style="font-size:clamp(22px,3vw,30px);">Transparent, Affordable Fee Structure</h2>
+        <p>Compare tuition fees and scholarship opportunities for our bachelor's programs.</p>
+      </div>
+      <div class="reveal" style="overflow-x:auto;margin-bottom:40px;">
+        <table
+          style="width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);">
+          <thead>
+            <tr style="background:var(--navy-deep);color:#fff;">
+              <th style="padding:16px 20px;text-align:left;font-size:13px;font-weight:700;letter-spacing:.05em;">Program
+              </th>
+              <th style="padding:16px 20px;text-align:center;font-size:13px;font-weight:700;letter-spacing:.05em;">
+                Duration</th>
+              <th style="padding:16px 20px;text-align:center;font-size:13px;font-weight:700;letter-spacing:.05em;">
+                Tuition Fee</th>
+              <th style="padding:16px 20px;text-align:center;font-size:13px;font-weight:700;letter-spacing:.05em;">
+                Scholarship</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--line);">
+              <td style="padding:16px 20px;font-weight:700;color:var(--navy-deep);font-size:14px;">Bachelor of Business
+                Administration (BBA)</td>
+              <td style="padding:16px 20px;text-align:center;color:var(--slate);font-size:14px;">4 Years</td>
+              <td style="padding:16px 20px;text-align:center;font-weight:800;color:var(--navy-deep);font-size:14px;">USD
+                27,700</td>
+              <td style="padding:16px 20px;text-align:center;font-weight:700;color:#1a8a4a;font-size:14px;">Up to USD
+                12,850</td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;font-weight:700;color:var(--navy-deep);font-size:14px;">BS Programs
+                (Information Technology, Data Science &amp; AI)</td>
+              <td style="padding:16px 20px;text-align:center;color:var(--slate);font-size:14px;">4 Years</td>
+              <td style="padding:16px 20px;text-align:center;font-weight:800;color:var(--navy-deep);font-size:14px;">USD
+                27,700</td>
+              <td style="padding:16px 20px;text-align:center;font-weight:700;color:#1a8a4a;font-size:14px;">Up to USD
+                12,850</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SCHOLARSHIP SECTION ============ -->
+  <section class="scholarship-section section-pad" id="scholarship">
+    <div class="scholarship-bg-img" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="scholarship-grid">
+        <div class="reveal">
+          <span class="eyebrow" style="color:var(--gold-light);">Glean CSR Scholarship</span>
+          <div class="scholarship-amount">USD 12,850</div>
+          <p class="scholarship-label">Maximum scholarship savings per student</p>
+          <div class="scholarship-points">
+            <div class="scholarship-point">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Glean CSR Merit Scholarship
+            </div>
+            <div class="scholarship-point">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Profile Screening Required
+            </div>
+            <div class="scholarship-point">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              MIT Martin Trust Center Academic Collaboration
+            </div>
+            <div class="scholarship-point">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Limited Scholarship Opportunities Available
+            </div>
+          </div>
+        </div>
+        <div class="scholarship-cta-card reveal">
+          <h3>Save up to USD 12,850 on Your Degree</h3>
+          <p>Apply now and find out if you qualify for the Glean CSR scholarship. Seats are limited — early applicants
+            get priority consideration.</p>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div class="fee-row" style="color:#fff;border-bottom:1px dashed rgba(255,255,255,0.2);padding-bottom:12px;">
+              <span>Total Tuition Fee</span>
+              <span style="font-weight:800;">USD 27,700</span>
+            </div>
+            <div class="fee-row" style="color:var(--gold-light);padding-bottom:4px;">
+              <span>Glean CSR Scholarship</span>
+              <span style="font-weight:800;">− USD 12,850</span>
+            </div>
+            <a href="#contact" class="btn btn-gold btn-block" style="margin-top:8px; font-weight:800;">Check My
+              Eligibility →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ CONTACT / REGISTER ============ --><!-- ============ CONTACT / REGISTER ============ -->
+  <section class="contact section-pad" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow" style="color:var(--gold-light);">Registration</span>
+          <h2>Register for the SEU Immersion Program by SEU and MIT</h2>
+          <p>Fill in your details and our counsellor will confirm your seat. Admission is strictly by invitation, and
+            seats are limited — register now to confirm your spot.</p>
+          <div class="contact-points">
+            <div>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              <span><strong>Date:</strong> Will be announced soon</span>
+            </div>
+            <div>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span><strong>Venue:</strong> Visakhapatnam, Andhra Pradesh</span>
+            </div>
+
+            <div>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span><strong>Phone:</strong> <a href="tel:+917416822551">+91 74168 22551</a> &nbsp;|&nbsp; <a
+                  href="tel:+917416822552">+91 74168 22552</a></span>
+            </div>
+            <div>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span><strong>Email:</strong> <a href="mailto:gahanaedtech@gmail.com">gahanaedtech@gmail.com</a></span>
+            </div>
+          </div>
+        </div>
+        <div class="form-card reveal" id="contact-form-card">
+          <form id="formWrap" onsubmit="event.preventDefault(); submitForm();" novalidate>
+            <h3 style="font-size:20px;font-weight:700;margin-bottom:20px;">Reserve Your Seat — Registration Required
+            </h3>
+            <div class="form-row two">
+              <div class="field">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="Name_First" placeholder="Your first name" required>
+              </div>
+              <div class="field">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="Name_Last" placeholder="Your last name" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="Email" placeholder="you@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" name="PhoneNumber_countrycode" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="program">Program of Interest</label>
+                <select id="program" name="Dropdown" required>
+                  <option value="">Select a program</option>
+                  <option>BS in Information Technology</option>
+                  <option>BS in Data Science &amp; Artificial Intelligence</option>
+                  <option>Bachelor of Business Administration (BBA)</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="checkline">
+              <input type="checkbox" id="consent" checked required>
+              <label for="consent">I agree to be contacted by Gahana Consultancy regarding SEU University admission
+                details and the upcoming immersion program.</label>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block" id="submit-btn">Register for Program →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+
+        <!-- Brand Column -->
+        <div>
+          <img src="logo-gahana.png" alt="Gahana Study Abroad"
+            style="height:40px;width:auto;margin-bottom:16px;display:block;">
+          <p style="font-size:13.5px;line-height:1.7;max-width:260px;color:rgba(255,255,255,0.55);">
+            Gahana Consultancy helps students pursue internationally recognised undergraduate degrees in Georgia — with
+            full guidance on admissions, scholarships, and visas.
+          </p>
+          <div class="foot-social">
+            <a href="https://www.facebook.com/share/193QhrBADy/" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/gahanaedtech?igsh=MWxsenp2NGQ0NWx3NQ==" target="_blank"
+              rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="https://wa.me/917416822552" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Column -->
+        <div>
+          <h4>Contact Us</h4>
+          <div class="foot-list">
+            <div class="foot-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <div>
+                <a href="tel:+917416822551">+91 74168 22551</a><br>
+                <a href="tel:+917416822552">+91 74168 22552</a>
+              </div>
+            </div>
+            <div class="foot-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:gahanaedtech@gmail.com">gahanaedtech@gmail.com</a>
+            </div>
+            <div class="foot-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Visakhapatnam,<br>Andhra Pradesh, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programs Column -->
+        <div>
+          <h4>Programs</h4>
+          <div class="foot-list">
+            <a href="#tuition">Bachelor of Business Administration (BBA)</a>
+            <a href="#tuition">BS in Information Technology</a>
+            <a href="#tuition">BS in Data Science &amp; Artificial Intelligence</a>
+          </div>
+        </div>
+
+        <!-- immersion program Column -->
+        <div>
+          <h4>Immersion Program Details</h4>
+          <div class="foot-list">
+            <div class="foot-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              <span>Dates to be announced soon</span>
+            </div>
+            <div class="foot-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Visakhapatnam, India</span>
+            </div>
+            <div class="foot-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              </svg>
+              <span>SEU University, Georgia</span>
+            </div>
+            <div class="foot-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <span>Registration Required &mdash; Register Now</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="foot-bottom">
+        <span>&copy; 2026 Gahana Consultancy. All rights reserved.</span>
+        <span>SEU University Georgia &nbsp;&middot;&nbsp; MIT Collaboration &nbsp;&middot;&nbsp; Study Abroad</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY MOBILE CTA ============ -->
+  <div class="sticky-cta" id="sticky-cta">
+    <div class="txt">
+      <b>SEU Immersion Program by SEU and MIT</b>
+      <span>Visakhapatnam | Registration Required | SEU &amp; MIT Professors</span>
+    </div>
+    <a href="#contact" class="btn btn-gold" id="sticky-cta-btn">Register Now</a>
+  </div>
+
+  <!-- ============ FLOATING EVENT NOTIFICATION ============ -->
+  <div class="event-float-btn" id="eventFloatBtn" onclick="scrollToEvent()" title="View Immersion Program Details"
+    role="button" aria-label="immersion program - Click for details">
+    <div class="event-float-icon">
+      <div class="event-float-pulse"></div>
+      <div class="event-float-dot"></div>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
+    </div>
+    <div class="event-float-text">
+      <span class="event-float-label">Register Now</span>
+      <span class="event-float-title">Apply for SEU &amp; MIT Immersion program</span>
+      <span class="event-float-meta">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor">
+          <polygon
+            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+        </svg>
+        Free Seat &nbsp;&middot;&nbsp; Visakhapatnam
+      </span>
+    </div>
+  </div>
+
+  <!-- ============ SCROLL TO TOP BUTTON ============ -->
+  <button id="scrollTopBtn" title="Scroll to Top" aria-label="Scroll to top of the page">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ============ FLOATING SOCIAL MEDIA SIDEBAR ============ -->
+  <div class="float-social-bar" aria-label="Follow us on social media">
+    <a href="https://www.facebook.com/share/193QhrBADy/" target="_blank" rel="noopener noreferrer"
+      class="float-social-link float-social-fb" aria-label="Facebook">
+      <span class="fs-label">Facebook</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-left:8px;">
+        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+      </svg>
+    </a>
+    <a href="https://www.instagram.com/gahanaedtech?igsh=MWxsenp2NGQ0NWx3NQ==" target="_blank" rel="noopener noreferrer"
+      class="float-social-link float-social-ig" aria-label="Instagram">
+      <span class="fs-label">Instagram</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        style="margin-left:8px;">
+        <rect x="2" y="2" width="20" height="20" rx="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+      </svg>
+    </a>
+    <a href="https://wa.me/917416822552" target="_blank" rel="noopener noreferrer"
+      class="float-social-link float-social-wa" aria-label="WhatsApp">
+      <span class="fs-label">WhatsApp</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-left:8px;">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- ============ THANK YOU SUCCESS MODAL ============ -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-content">
+      <div class="modal-icon">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+          <polyline points="22 4 12 14.01 9 11.01" />
+        </svg>
+      </div>
+      <h3>Thanks for Registration!</h3>
+      <p>We have successfully received your details. Our study abroad experts from Gahana Consultancy will get in touch
+        with you shortly to confirm your seat layout and Immersion Program Details.</p>
+      <button class="btn btn-gold modal-close-btn" onclick="closeModal()">Close Window</button>
+    </div>
+  </div>
+
+  <script>
+    // Countdown logic removed (dates to be announced)
+
+    // Scroll reveal
+    (function () {
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in-view'); obs.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    })();
+
+    // Modal control
+    function submitForm() {
+      // Clear any existing errors
+      document.querySelectorAll('.field-error-msg').forEach(el => el.remove());
+      document.querySelectorAll('.field.error').forEach(el => el.classList.remove('error'));
+      document.querySelectorAll('.checkline.error').forEach(el => el.classList.remove('error'));
+      const oldSubmitError = document.getElementById('form-submit-error-msg');
+      if (oldSubmitError) oldSubmitError.remove();
+
+      // Retrieve input elements and values
+      const fnameInput = document.getElementById('fname');
+      const lnameInput = document.getElementById('lname');
+      const emailInput = document.getElementById('email');
+      const phoneInput = document.getElementById('phone');
+      const programSelect = document.getElementById('program');
+      const consentCheckbox = document.getElementById('consent');
+      const submitBtn = document.getElementById('submit-btn');
+
+      const fname = fnameInput.value.trim();
+      const lname = lnameInput.value.trim();
+      const email = emailInput.value.trim();
+      const phone = phoneInput.value.trim();
+      const program = programSelect.value;
+      const consent = consentCheckbox.checked;
+
+      let hasError = false;
+
+      function showError(inputEl, msg) {
+        hasError = true;
+        const parentField = inputEl.closest('.field');
+        if (parentField) {
+          parentField.classList.add('error');
+          const errorMsg = document.createElement('span');
+          errorMsg.className = 'field-error-msg';
+          errorMsg.textContent = msg;
+          parentField.appendChild(errorMsg);
+        }
+      }
+
+      // 1. Validate First Name
+      const nameRegex = /^[a-zA-Z\s'-]+$/;
+      if (!fname) {
+        showError(fnameInput, 'First name is required.');
+      } else if (!nameRegex.test(fname)) {
+        showError(fnameInput, 'First name must contain only letters.');
+      }
+
+      // 2. Validate Last Name
+      if (!lname) {
+        showError(lnameInput, 'Last name is required.');
+      } else if (!nameRegex.test(lname)) {
+        showError(lnameInput, 'Last name must contain only letters.');
+      }
+
+      // 3. Validate Email
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!email) {
+        showError(emailInput, 'Email address is required.');
+      } else if (!email.includes('@')) {
+        showError(emailInput, 'Email address must contain @.');
+      } else if (!emailRegex.test(email)) {
+        showError(emailInput, 'Please enter a valid email address.');
+      }
+
+      // 4. Validate Phone
+      const phoneRegex = /^\+?[0-9\s\-()]+$/;
+      const digitsOnly = phone.replace(/\D/g, '');
+      if (!phone) {
+        showError(phoneInput, 'Phone number is required.');
+      } else if (!phoneRegex.test(phone)) {
+        showError(phoneInput, 'Phone number must contain only numbers.');
+      } else if (digitsOnly.length < 10) {
+        showError(phoneInput, 'Please enter a valid phone number (at least 10 digits).');
+      }
+
+      // 5. Validate Program
+      if (!program) {
+        showError(programSelect, 'Please select a program of interest.');
+      }
+
+      // 6. Validate Consent
+      if (!consent) {
+        hasError = true;
+        const checkline = consentCheckbox.closest('.checkline');
+        if (checkline) {
+          checkline.classList.add('error');
+        }
+      }
+
+      if (hasError) {
+        return;
+      }
+
+      // Disable button and show loading state
+      const originalBtnText = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = 'Registering...';
+
+      // Prepare payload for Zoho Forms using FormData
+      const formData = new FormData();
+      formData.append('Name_First', fname);
+      formData.append('Name_Last', lname);
+      formData.append('Email', email);
+      formData.append('PhoneNumber_countrycode', phone);
+      formData.append('Dropdown', program);
+
+      // Submit via fetch to the Zoho Forms endpoint
+      fetch('https://forms.zohopublic.com/gahanastudyabroadgm1/form/SEUUGImmersionRegistration/formperma/nRoMr-DrAMRPxd3wSUZ9s_svOdlT6yWEC0yGAbhAPFM/htmlRecords/submit', {
+        method: 'POST',
+        mode: 'no-cors',
+        body: formData
+      })
+        .then(() => {
+          // Open the thank you modal popup
+          document.getElementById('successModal').classList.add('active');
+          // Reset form fields
+          fnameInput.value = '';
+          lnameInput.value = '';
+          emailInput.value = '';
+          phoneInput.value = '';
+          programSelect.selectedIndex = 0;
+        })
+        .catch(err => {
+          console.error('Error submitting form:', err);
+          // Display submit error message at the bottom of the form wrapper
+          const formWrap = document.getElementById('formWrap');
+          const errorDiv = document.createElement('div');
+          errorDiv.id = 'form-submit-error-msg';
+          errorDiv.className = 'form-submit-error';
+          errorDiv.textContent = 'Unable to complete registration. Please check your internet connection and try again, or contact us directly at +91 74168 22551.';
+          formWrap.insertBefore(errorDiv, submitBtn);
+        })
+        .finally(() => {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalBtnText;
+        });
+    }
+
+    function closeModal() {
+      document.getElementById('successModal').classList.remove('active');
+    }
+
+    // Floating event widget
+    function scrollToEvent() {
+      const target = document.getElementById('about');
+      if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
+    function dismissFloat(e) {
+      e.stopPropagation();
+      const btn = document.getElementById('eventFloatBtn');
+      btn.style.transition = 'opacity .4s ease, transform .4s ease';
+      btn.style.opacity = '0';
+      btn.style.transform = 'scale(0.7)';
+      setTimeout(() => btn.style.display = 'none', 420);
+    }
+
+    // Scroll to Top behavior
+    (function () {
+      const scrollTopBtn = document.getElementById('scrollTopBtn');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 400) {
+          scrollTopBtn.classList.add('show');
+        } else {
+          scrollTopBtn.classList.remove('show');
+        }
+      });
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>
