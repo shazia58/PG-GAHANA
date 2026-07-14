@@ -3166,14 +3166,23 @@
        ============================================= */
 
     /* ---- Global overflow guard ---- */
-    html, body {
+    html,
+    body {
       overflow-x: hidden;
       max-width: 100%;
     }
-    *, *::before, *::after {
+
+    *,
+    *::before,
+    *::after {
       max-width: 100%;
     }
-    img, svg, video, canvas, iframe {
+
+    img,
+    svg,
+    video,
+    canvas,
+    iframe {
       max-width: 100%;
       height: auto;
     }
@@ -3183,9 +3192,11 @@
       .wrap {
         padding: 0 32px;
       }
+
       .section-pad {
         padding: 70px 0;
       }
+
       .section-head {
         margin-bottom: 40px;
       }
@@ -3194,10 +3205,12 @@
       .nav-phone-link {
         display: none;
       }
+
       #nav-tuition {
         font-size: 13px;
         padding-left: 14px;
       }
+
       #nav-apply {
         padding: 9px 18px;
         font-size: 13px;
@@ -3207,20 +3220,25 @@
       .new-hero-left-content {
         width: 52%;
       }
+
       .new-hero-visual-bleed {
         width: 50%;
       }
+
       .new-hero-headline {
         font-size: clamp(24px, 3.2vw, 36px);
       }
+
       .mit-opportunity-banner {
         flex-wrap: wrap;
         gap: 16px;
         padding: 20px 24px;
       }
+
       .mit-opp-col.opp-col-1 {
         flex: 0 0 auto;
       }
+
       .mit-opp-divider {
         display: none;
       }
@@ -3229,6 +3247,7 @@
       .partners-logos-wrap {
         gap: 20px;
       }
+
       .partner-logo-circle {
         width: 46px;
         height: 46px;
@@ -3238,9 +3257,12 @@
       .highlight-card {
         grid-template-columns: 1fr 0.85fr;
       }
-      .h-card-left, .h-card-right {
+
+      .h-card-left,
+      .h-card-right {
         padding: 30px 24px;
       }
+
       .pricing-free-badge {
         font-size: 30px;
       }
@@ -3249,11 +3271,17 @@
       .about-unified-grid {
         grid-template-columns: 1fr 1fr !important;
       }
+
       .card-3 {
         grid-column: auto !important;
         grid-row: auto !important;
       }
-      .card-4, .card-5, .card-6, .card-7, .card-8 {
+
+      .card-4,
+      .card-5,
+      .card-6,
+      .card-7,
+      .card-8 {
         grid-column: auto !important;
         grid-row: auto !important;
       }
@@ -3272,6 +3300,7 @@
       .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+
       .gallery-item {
         height: 220px;
       }
@@ -3290,6 +3319,7 @@
       .contact-grid {
         grid-template-columns: 1fr;
       }
+
       .form-card {
         padding: 28px 24px;
       }
@@ -3312,19 +3342,24 @@
 
     /* ---- Mobile: max 767px ---- */
     @media (max-width: 767px) {
+
       /* Base spacing */
       .wrap {
         padding: 0 16px;
       }
+
       .section-pad {
         padding: 52px 0;
       }
+
       .section-head {
         margin-bottom: 30px;
       }
+
       .section-head h2 {
         font-size: clamp(22px, 6vw, 28px);
       }
+
       .section-head p {
         font-size: 14px;
       }
@@ -3334,15 +3369,19 @@
         height: 64px;
         padding: 0 14px;
       }
+
       .brand img {
         height: 38px;
       }
+
       .nav-phone-link {
         display: none !important;
       }
+
       #nav-tuition {
         display: none !important;
       }
+
       #nav-apply {
         padding: 9px 16px;
         font-size: 13px;
@@ -3353,47 +3392,56 @@
         flex-direction: column;
         overflow: hidden;
       }
+
       .new-hero-wrap {
         padding-top: 20px;
         padding-bottom: 28px;
         position: relative;
         z-index: 10;
       }
+
       .new-hero-left-content {
         width: 100%;
         padding-bottom: 0;
       }
+
       .new-hero-visual-bleed {
         position: relative !important;
         width: 100% !important;
         height: 240px !important;
         order: -1;
       }
+
       .curved-border-gold {
         clip-path: none !important;
         border-radius: 0 !important;
       }
+
       .curved-visual-wrapper {
         left: 0 !important;
         width: 100% !important;
         clip-path: none !important;
         border-radius: 0 !important;
       }
+
       .new-hero-headline {
         font-size: clamp(22px, 7.5vw, 32px);
         margin-bottom: 12px;
       }
+
       .headline-gold-line {
         width: 56px;
         height: 3px;
         margin-bottom: 18px;
       }
+
       .georgia-badge-card {
         padding: 10px 14px;
         gap: 12px;
         max-width: 100%;
         border-radius: 30px;
       }
+
       .georgia-badge-text {
         font-size: 12.5px;
       }
@@ -3403,23 +3451,29 @@
         max-width: 100%;
         margin-bottom: 18px;
       }
+
       .association-card {
         padding: 16px 14px 0 14px;
       }
+
       .association-logos {
         gap: 10px;
         margin-bottom: 12px;
       }
+
       .association-logo-item img {
         max-height: 66px;
       }
+
       .association-logo-martin {
         max-height: 76px !important;
         transform: scale(1.0);
       }
+
       .association-divider {
         height: 56px;
       }
+
       .association-banner {
         width: calc(100% + 28px) !important;
         margin-left: -14px !important;
@@ -3438,13 +3492,16 @@
         margin-top: 24px;
         border-radius: 14px;
       }
+
       .mit-opp-divider {
         display: none;
       }
+
       .mit-opp-col.opp-col-1 {
         flex: none;
         width: 100%;
       }
+
       .opp-description {
         font-size: 12px;
       }
@@ -3453,6 +3510,7 @@
       .partners-logos-banner {
         overflow: hidden;
       }
+
       .partners-logos-wrap {
         flex-direction: row;
         gap: 10px;
@@ -3460,21 +3518,26 @@
         padding: 0 14px;
         justify-content: flex-start;
       }
+
       .partners-logos-left {
         flex-shrink: 0;
         gap: 6px;
       }
+
       .partner-logo-circle {
         width: 40px;
         height: 40px;
       }
+
       .partner-logo-line {
         width: 16px;
       }
+
       .partners-logos-right {
         min-width: 0;
         overflow: hidden;
       }
+
       .marquee-text {
         font-size: 13px;
       }
@@ -3483,10 +3546,12 @@
       .hero-countdown {
         margin-top: 18px;
       }
+
       .cd-card {
         min-width: 54px;
         padding: 8px 6px;
       }
+
       .cd-card span {
         font-size: 17px;
       }
@@ -3495,26 +3560,32 @@
       .highlight-details-sec {
         padding: 44px 0;
       }
+
       .highlight-card {
         grid-template-columns: 1fr !important;
         overflow: visible;
       }
+
       .h-card-left {
         padding: 24px 18px;
       }
+
       .h-card-right {
         padding: 24px 18px;
         border-radius: var(--radius-md);
       }
+
       .h-info-content p {
         font-size: 15px;
       }
+
       .pricing-free-badge {
         font-size: 26px;
         gap: 6px;
         flex-wrap: wrap;
         justify-content: center;
       }
+
       .btn-pricing-register {
         padding: 11px 18px;
         font-size: 13px;
@@ -3524,14 +3595,23 @@
       .about-unified-grid {
         grid-template-columns: 1fr !important;
       }
-      .card-1, .card-2, .card-3, .card-4, .card-5,
-      .card-6, .card-7, .card-8 {
+
+      .card-1,
+      .card-2,
+      .card-3,
+      .card-4,
+      .card-5,
+      .card-6,
+      .card-7,
+      .card-8 {
         grid-column: auto !important;
         grid-row: auto !important;
       }
+
       .about-speaker-img-wrap {
         height: 200px;
       }
+
       .about-speaker-info {
         padding: 18px 16px;
       }
@@ -3540,6 +3620,7 @@
       .premium-callout-grid {
         grid-template-columns: 1fr !important;
       }
+
       .premium-callout-card {
         padding: 20px 16px;
       }
@@ -3555,6 +3636,7 @@
       .choose-grid {
         grid-template-columns: 1fr !important;
       }
+
       .choose-card {
         padding: 20px 16px;
       }
@@ -3564,6 +3646,7 @@
         grid-template-columns: 1fr !important;
         gap: 14px;
       }
+
       .gallery-item {
         height: 200px;
       }
@@ -3572,15 +3655,19 @@
       .prog-grid {
         grid-template-columns: 1fr !important;
       }
+
       .prog-body {
         padding: 18px 16px;
       }
+
       .prog-body h3 {
         min-height: auto !important;
       }
+
       .prog-header-row {
         min-height: auto !important;
       }
+
       .prog-desc {
         min-height: auto !important;
       }
@@ -3589,6 +3676,7 @@
       .fee-grid {
         grid-template-columns: 1fr !important;
       }
+
       .fee-card {
         padding: 26px 18px;
       }
@@ -3597,6 +3685,7 @@
       .scholarship-grid {
         grid-template-columns: 1fr !important;
       }
+
       .scholarship-cta-card {
         padding: 22px 18px;
       }
@@ -3606,14 +3695,17 @@
         grid-template-columns: 1fr !important;
         gap: 24px;
       }
+
       .journey-info-item {
         grid-template-columns: auto 1fr;
         gap: 14px;
         padding: 18px 16px;
       }
+
       .journey-card-highlighted {
         padding: 28px 20px;
       }
+
       .journey-badge-row {
         flex-wrap: wrap;
         justify-content: center;
@@ -3625,12 +3717,15 @@
         grid-template-columns: 1fr !important;
         gap: 24px;
       }
+
       .contact-info p {
         max-width: 100%;
       }
+
       .form-card {
         padding: 22px 16px;
       }
+
       .form-row.two {
         grid-template-columns: 1fr !important;
       }
@@ -3641,12 +3736,14 @@
         gap: 28px;
         padding-bottom: 32px;
       }
+
       .foot-bottom {
         flex-direction: column;
         text-align: center;
         gap: 6px;
         padding-top: 16px;
       }
+
       footer {
         padding: 40px 0 0;
       }
@@ -3660,16 +3757,19 @@
         left: 0 !important;
         gap: 4px;
       }
+
       .float-social-link {
         width: 40px !important;
         height: 40px !important;
         border-radius: 0 6px 6px 0 !important;
         padding: 0 10px !important;
       }
+
       .float-social-link:hover {
         width: 40px !important;
         padding: 0 10px !important;
       }
+
       .float-social-link .fs-label {
         display: none !important;
       }
@@ -3686,9 +3786,11 @@
         max-width: calc(100vw - 80px);
         border-radius: 40px;
       }
+
       .event-float-title {
         font-size: 12px;
       }
+
       .event-float-icon {
         width: 36px;
         height: 36px;
@@ -3707,9 +3809,11 @@
         padding: 12px 14px;
         gap: 10px;
       }
+
       .sticky-cta .txt b {
         font-size: 13px;
       }
+
       .sticky-cta .btn {
         padding: 10px 16px;
         font-size: 13px;
@@ -3732,37 +3836,47 @@
       .new-hero-visual-bleed {
         height: 200px !important;
       }
+
       .new-hero-headline {
         font-size: clamp(20px, 7vw, 26px);
       }
+
       .georgia-badge-icon {
         width: 38px;
         height: 38px;
       }
+
       .mit-opp-icon {
         width: 36px;
         height: 36px;
       }
+
       .mit-opp-icon svg {
         width: 18px;
         height: 18px;
       }
+
       .gallery-item {
         height: 180px;
       }
+
       .event-float-btn {
         max-width: calc(100vw - 70px);
         padding: 9px 11px 9px 9px;
       }
+
       .event-float-meta {
         display: none;
       }
+
       .pricing-free-badge {
         font-size: 22px;
       }
+
       .scholarship-amount {
         font-size: clamp(40px, 10vw, 58px);
       }
+
       .journey-card-highlighted {
         padding: 22px 14px;
       }
@@ -3773,6 +3887,7 @@
       .wrap {
         padding: 0 12px;
       }
+
       .association-banner {
         width: calc(100% + 24px) !important;
         margin-left: -12px !important;
@@ -3780,27 +3895,34 @@
         font-size: 8.5px;
         gap: 6px;
       }
+
       .new-hero-headline {
         font-size: 20px;
       }
+
       .pricing-free-badge {
         font-size: 20px;
         gap: 4px;
       }
+
       .sticky-cta .txt span {
         display: none;
       }
+
       .sticky-cta {
         padding: 10px 12px;
       }
+
       .sticky-cta .btn {
         padding: 9px 13px;
         font-size: 12px;
       }
+
       .event-float-btn {
         right: 8px;
         max-width: calc(100vw - 66px);
       }
+
       #scrollTopBtn {
         left: 8px;
       }
@@ -3812,9 +3934,11 @@
         padding: 8px 10px 8px 8px;
         gap: 8px;
       }
+
       .event-float-text {
         max-width: 120px;
       }
+
       .event-float-title {
         font-size: 11px;
         white-space: nowrap;
@@ -3822,9 +3946,11 @@
         text-overflow: ellipsis;
         max-width: 120px;
       }
+
       .cd-card {
         min-width: 46px;
       }
+
       .cd-card span {
         font-size: 15px;
       }
@@ -3835,21 +3961,27 @@
       .section-pad {
         padding: 90px 0;
       }
+
       .about-unified-grid {
         grid-template-columns: repeat(3, 1fr);
       }
+
       .choose-grid {
         grid-template-columns: repeat(3, 1fr);
       }
+
       .prog-grid {
         grid-template-columns: repeat(3, 1fr);
       }
+
       .fee-grid {
         grid-template-columns: repeat(3, 1fr);
       }
+
       .gallery-grid {
         grid-template-columns: repeat(3, 1fr);
       }
+
       .foot-grid {
         grid-template-columns: 1.6fr 1fr 1fr 1fr;
       }
@@ -3867,6 +3999,7 @@
       :root {
         --container: 1400px;
       }
+
       .section-pad {
         padding: 100px 0;
       }
@@ -4488,7 +4621,7 @@
             <div class="prog-meta">
               <div>
                 <div class="k">Duration</div>
-                <div class="v">4 Years</div>
+                <div class="v">3 years</div>
               </div>
               <div>
                 <div class="k">Language</div>
@@ -4519,7 +4652,7 @@
             <div class="prog-meta">
               <div>
                 <div class="k">Duration</div>
-                <div class="v">4 Years</div>
+                <div class="v">3 years</div>
               </div>
               <div>
                 <div class="k">Language</div>
@@ -4550,7 +4683,7 @@
             <div class="prog-meta">
               <div>
                 <div class="k">Duration</div>
-                <div class="v">4 Years</div>
+                <div class="v">3 years</div>
               </div>
               <div>
                 <div class="k">Language</div>
@@ -4596,7 +4729,7 @@
             <tr style="border-bottom:1px solid var(--line);">
               <td style="padding:16px 20px;font-weight:700;color:var(--navy-deep);font-size:14px;">Bachelor of Business
                 Administration (BBA)</td>
-              <td style="padding:16px 20px;text-align:center;color:var(--slate);font-size:14px;">4 Years</td>
+              <td style="padding:16px 20px;text-align:center;color:var(--slate);font-size:14px;">3 years</td>
               <td style="padding:16px 20px;text-align:center;font-weight:800;color:var(--navy-deep);font-size:14px;">USD
                 27,700</td>
               <td style="padding:16px 20px;text-align:center;font-weight:700;color:#1a8a4a;font-size:14px;">Up to USD
@@ -4605,7 +4738,7 @@
             <tr>
               <td style="padding:16px 20px;font-weight:700;color:var(--navy-deep);font-size:14px;">BS Programs
                 (Information Technology, Data Science &amp; AI)</td>
-              <td style="padding:16px 20px;text-align:center;color:var(--slate);font-size:14px;">4 Years</td>
+              <td style="padding:16px 20px;text-align:center;color:var(--slate);font-size:14px;">3 years</td>
               <td style="padding:16px 20px;text-align:center;font-weight:800;color:var(--navy-deep);font-size:14px;">USD
                 27,700</td>
               <td style="padding:16px 20px;text-align:center;font-weight:700;color:#1a8a4a;font-size:14px;">Up to USD
